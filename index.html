@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183b36">
+  <title>Daily Prayer Readings</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #202b28;
+      --muted: #596761;
+      --paper: #f5f4ef;
+      --card: #fffefa;
+      --green: #183b36;
+      --line: #d9ded7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.55 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    main { width: min(760px, 100%); margin: 0 auto; padding: 2rem 1rem 3rem; }
+    header { margin-bottom: 1.5rem; }
+    h1 { margin: 0; color: var(--green); font-size: clamp(1.8rem, 6vw, 2.6rem); line-height: 1.15; }
+    .subtitle { margin: .5rem 0 0; color: var(--muted); }
+    .controls {
+      display: flex;
+      align-items: end;
+      gap: .75rem;
+      flex-wrap: wrap;
+      margin: 1.25rem 0 1.5rem;
+    }
+    label { display: grid; gap: .3rem; font-weight: 650; }
+    input, button {
+      min-height: 44px;
+      border: 1px solid #aab7af;
+      border-radius: .55rem;
+      padding: .55rem .8rem;
+      background: var(--card);
+      color: var(--ink);
+      font: inherit;
+    }
+    button { cursor: pointer; font-weight: 650; }
+    button:hover { border-color: var(--green); }
+    button:focus-visible, input:focus-visible { outline: 3px solid #77a89b; outline-offset: 2px; }
+    #today-button { background: var(--green); border-color: var(--green); color: white; }
+    #selected-date { margin: 0 0 .85rem; font-size: 1.2rem; font-weight: 700; }
+    .offices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+    article {
+      min-width: 0;
+      padding: 1.1rem 1.15rem;
+      border: 1px solid var(--line);
+      border-radius: .8rem;
+      background: var(--card);
+      box-shadow: 0 2px 10px #183b360a;
+    }
+    h2 { margin: 0 0 .9rem; color: var(--green); font-size: 1.25rem; }
+    h3 { margin: 1rem 0 .25rem; color: var(--muted); font-size: .88rem; letter-spacing: .035em; text-transform: uppercase; }
+    ul { margin: .2rem 0 0; padding-left: 1.2rem; }
+    li + li { margin-top: .35rem; }
+    #status { margin: 1rem 0 0; color: var(--muted); }
+    .error { color: #8e2929 !important; }
+    footer { margin-top: 1.5rem; color: var(--muted); font-size: .85rem; }
+    @media (max-width: 560px) {
+      main { padding-top: 1.4rem; }
+      .offices { grid-template-columns: 1fr; }
+      article { padding: 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Daily Prayer Readings</h1>
+      <p class="subtitle">Morning Prayer and Evening Prayer</p>
+    </header>
+
+    <div class="controls">
+      <label for="date-picker">Choose a date
+        <input id="date-picker" type="date">
+      </label>
+      <button id="today-button" type="button">Today</button>
+    </div>
+
+    <p id="selected-date" aria-live="polite"></p>
+    <section class="offices" aria-label="Prayer readings">
+      <article id="morning" aria-labelledby="morning-title">
+        <h2 id="morning-title">Morning Prayer</h2>
+        <div class="reading-content"></div>
+      </article>
+      <article id="evening" aria-labelledby="evening-title">
+        <h2 id="evening-title">Evening Prayer</h2>
+        <div class="reading-content"></div>
+      </article>
+    </section>
+    <p id="status" role="status"></p>
+    <footer>Readings from the Anglican Diocese of Singapore lectionary.</footer>
+  </main>
+
+  <script>
+    const datePicker = document.querySelector("#date-picker");
+    const selectedDate = document.querySelector("#selected-date");
+    const status = document.querySelector("#status");
+    const offices = {
+      morning: document.querySelector("#morning .reading-content"),
+      evening: document.querySelector("#evening .reading-content"),
+    };
+    let readingsByDate = {};
+    let coverage = {};
+
+    // Build a local calendar date without converting it through UTC.
+    function localDateKey(date) {
+      const year = date.getFullYear();
+      const month = String(date.getMonth() + 1).padStart(2, "0");
+      const day = String(date.getDate()).padStart(2, "0");
+      return `${year}-${month}-${day}`;
+    }
+
+    function addList(container, heading, entries) {
+      if (!Array.isArray(entries) || entries.length === 0) return;
+      const title = document.createElement("h3");
+      title.textContent = heading;
+      const list = document.createElement("ul");
+      for (const entry of entries) {
+        const item = document.createElement("li");
+        item.textContent = entry;
+        list.append(item);
+      }
+      container.append(title, list);
+    }
+
+    function render(key) {
+      const record = readingsByDate[key];
+      const date = new Date(`${key}T12:00:00`);
+      selectedDate.textContent = new Intl.DateTimeFormat(undefined, {
+        weekday: "long", year: "numeric", month: "long", day: "numeric",
+      }).format(date);
+      datePicker.value = key;
+      status.classList.remove("error");
+
+      if (!record) {
+        for (const content of Object.values(offices)) content.replaceChildren();
+        status.textContent = `No readings are included for this date. The supplied lectionary covers ${coverage.start} to ${coverage.end}.`;
+        return;
+      }
+
+      for (const [name, content] of Object.entries(offices)) {
+        content.replaceChildren();
+        addList(content, "Psalmody", record[name]?.psalms);
+        addList(content, "Readings", record[name]?.readings);
+      }
+      status.textContent = "";
+    }
+
+    async function start() {
+      try {
+        const response = await fetch("lectionary.json", { cache: "no-cache" });
+        if (!response.ok) throw new Error(`Could not load lectionary.json (${response.status})`);
+        const document = await response.json();
+        readingsByDate = document.readings;
+        coverage = document.metadata;
+        datePicker.min = coverage.coverage_start;
+        datePicker.max = coverage.coverage_end;
+        render(localDateKey(new Date()));
+      } catch (error) {
+        status.classList.add("error");
+        status.textContent = `${error.message}. Open this page through a web server or publish it as a static site.`;
+      }
+    }
+
+    datePicker.addEventListener("change", () => {
+      if (datePicker.value) render(datePicker.value);
+    });
+    document.querySelector("#today-button").addEventListener("click", () => {
+      render(localDateKey(new Date()));
+    });
+    start();
+  </script>
+</body>
+</html>

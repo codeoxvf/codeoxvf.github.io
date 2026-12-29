@@ -1,0 +1,7292 @@
+{
+  "metadata": {
+    "title": "Anglican Diocese of Singapore lectionary: Advent 2026 to eve of Advent 2027",
+    "source_file": "lectionary.pdf",
+    "coverage_start": "2026-11-29",
+    "coverage_end": "2027-11-27",
+    "date_format": "ISO 8601 (YYYY-MM-DD)",
+    "reading_values": "Each office has psalmody and two ordered Bible reading references."
+  },
+  "readings": {
+    "2026-11-29": {
+      "morning": {
+        "psalms": [
+          "Psalm 44"
+        ],
+        "readings": [
+          "Isaiah 2.1-5",
+          "Luke 12.35-48"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 25 [or 25.1-9]"
+        ],
+        "readings": [
+          "Isaiah 1.1-20",
+          "Matthew 21.1-13"
+        ]
+      }
+    },
+    "2026-11-30": {
+      "morning": {
+        "psalms": [
+          "Psalms 47, 147.1-12"
+        ],
+        "readings": [
+          "Ezekiel 47.1-12",
+          "John 12.20-32"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 87, 96"
+        ],
+        "readings": [
+          "Zechariah 8.20-end",
+          "John 1.35-42"
+        ]
+      }
+    },
+    "2026-12-01": {
+      "morning": {
+        "psalms": [
+          "Psalms 80, 82 or 5, 6 (8)"
+        ],
+        "readings": [
+          "Isaiah 43.1-13",
+          "Revelation 20"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 74, 75 or 9, 10*"
+        ],
+        "readings": [
+          "Isaiah 26.1-13",
+          "Matthew 12.22-37"
+        ]
+      }
+    },
+    "2026-12-02": {
+      "morning": {
+        "psalms": [
+          "Psalms 5,7 or 119.1-32"
+        ],
+        "readings": [
+          "Isaiah 43.14-end",
+          "Revelation 21.1-8"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 76, 77 or 11, 12, 13"
+        ],
+        "readings": [
+          "Isaiah 28.1-13",
+          "Matthew 12.38-end"
+        ]
+      }
+    },
+    "2026-12-03": {
+      "morning": {
+        "psalms": [
+          "Psalms 42, 43 or 14, 15, 16"
+        ],
+        "readings": [
+          "Isaiah 44.1-8",
+          "Revelation 21.9-21"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 40, 46 or 18*"
+        ],
+        "readings": [
+          "Isaiah 28.14-end",
+          "Matthew 13.1-23"
+        ]
+      }
+    },
+    "2026-12-04": {
+      "morning": {
+        "psalms": [
+          "Psalms 25, 26 or 17, 19"
+        ],
+        "readings": [
+          "Isaiah 44.9-23",
+          "Revelation 21.22—22.5"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 16, 17 or 22"
+        ],
+        "readings": [
+          "Isaiah 29.1-14",
+          "Matthew 13.24-43"
+        ]
+      }
+    },
+    "2026-12-05": {
+      "morning": {
+        "psalms": [
+          "Psalms 9 (10) or 20, 21, 23"
+        ],
+        "readings": [
+          "Isaiah 44.24—45.13",
+          "Revelation 22.6-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 27, 28 or 24, 25"
+        ],
+        "readings": [
+          "Isaiah 29.15-end",
+          "Matthew 13.44-end"
+        ]
+      }
+    },
+    "2026-12-06": {
+      "morning": {
+        "psalms": [
+          "Psalm 80"
+        ],
+        "readings": [
+          "Zephaniah 3.14-end",
+          "Luke 1.5-20"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 40 [or 40.12-end]"
+        ],
+        "readings": [
+          "1 Kings 22.1-28",
+          "Romans 15.4-13"
+        ]
+      }
+    },
+    "2026-12-07": {
+      "morning": {
+        "psalms": [
+          "Psalm 44 or 27, 30"
+        ],
+        "readings": [
+          "Isaiah 45.14-end",
+          "1 Thessalonians 1"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 144, 146 or 26, 28, 29"
+        ],
+        "readings": [
+          "Isaiah 30.1-18",
+          "Matthew 14.1-12"
+        ]
+      }
+    },
+    "2026-12-08": {
+      "morning": {
+        "psalms": [
+          "Psalms 56, 57 or 32, 36"
+        ],
+        "readings": [
+          "Isaiah 46",
+          "1 Thessalonians 2.1-12"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 11, 12, 13 or 33"
+        ],
+        "readings": [
+          "Isaiah 30.19-end",
+          "Matthew 14.13-end"
+        ]
+      }
+    },
+    "2026-12-09": {
+      "morning": {
+        "psalms": [
+          "Psalms 62, 63 or 34"
+        ],
+        "readings": [
+          "Isaiah 47",
+          "1 Thessalonians 2.13-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 10, 14 or 119.33-56"
+        ],
+        "readings": [
+          "Isaiah 31",
+          "Matthew 15.1-20"
+        ]
+      }
+    },
+    "2026-12-10": {
+      "morning": {
+        "psalms": [
+          "Psalms 53, 54, 60 or 37*"
+        ],
+        "readings": [
+          "Isaiah 48.1-11",
+          "1 Thessalonians 3"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 73 or 39, 40"
+        ],
+        "readings": [
+          "Isaiah 32",
+          "Matthew 15.21-28"
+        ]
+      }
+    },
+    "2026-12-11": {
+      "morning": {
+        "psalms": [
+          "Psalms 85, 86 or 31"
+        ],
+        "readings": [
+          "Isaiah 48.12-end",
+          "1 Thessalonians 4.1-12"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 82, 90 or 35"
+        ],
+        "readings": [
+          "Isaiah 33.1-22",
+          "Matthew 15.29-end"
+        ]
+      }
+    },
+    "2026-12-12": {
+      "morning": {
+        "psalms": [
+          "Psalm 145 or 41, 42, 43"
+        ],
+        "readings": [
+          "Isaiah 49.1-13",
+          "1 Thessalonians 4.13-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 93, 94 or 45, 46"
+        ],
+        "readings": [
+          "Isaiah 35",
+          "Matthew 16.1-12"
+        ]
+      }
+    },
+    "2026-12-13": {
+      "morning": {
+        "psalms": [
+          "Psalms 50.1-6, 62"
+        ],
+        "readings": [
+          "Isaiah 12",
+          "Luke 1.57-66"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 68.1-19 [or 68.1-8]"
+        ],
+        "readings": [
+          "Malachi 3.1-4; 4",
+          "Philippians 4.4-7"
+        ]
+      }
+    },
+    "2026-12-14": {
+      "morning": {
+        "psalms": [
+          "Psalm 40 or 44"
+        ],
+        "readings": [
+          "Isaiah 49.14-25",
+          "1 Thessalonians 5.1-11"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 25, 26 or 47, 49"
+        ],
+        "readings": [
+          "Isaiah 38.1-8, 21-22",
+          "Matthew 16.13-end"
+        ]
+      }
+    },
+    "2026-12-15": {
+      "morning": {
+        "psalms": [
+          "Psalms 70, 74 or 48, 52"
+        ],
+        "readings": [
+          "Isaiah 50",
+          "1 Thessalonians 5.12-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 50, 54 or 50"
+        ],
+        "readings": [
+          "Isaiah 38.9-20",
+          "Matthew 17.1-13"
+        ]
+      }
+    },
+    "2026-12-16": {
+      "morning": {
+        "psalms": [
+          "Psalms 75, 96 or 119.57-80"
+        ],
+        "readings": [
+          "Isaiah 51.1-8",
+          "2 Thessalonians 1"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 25, 82 or 59, 60 (67)"
+        ],
+        "readings": [
+          "Isaiah 39",
+          "Matthew 17.14-21"
+        ]
+      }
+    },
+    "2026-12-17": {
+      "morning": {
+        "psalms": [
+          "Psalms 76, 97 or 56, 57 (63*)"
+        ],
+        "readings": [
+          "Isaiah 51.9-16",
+          "2 Thessalonians 2"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 44 or 61, 62, 64"
+        ],
+        "readings": [
+          "Zephaniah 1.1—2.3",
+          "Matthew 17.22-end"
+        ]
+      }
+    },
+    "2026-12-18": {
+      "morning": {
+        "psalms": [
+          "Psalms 77, 98 or 51, 54"
+        ],
+        "readings": [
+          "Isaiah 51.17-end",
+          "2 Thessalonians 3"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 49 or 38"
+        ],
+        "readings": [
+          "Zephaniah 3.1-13",
+          "Matthew 18.1-20"
+        ]
+      }
+    },
+    "2026-12-19": {
+      "morning": {
+        "psalms": [
+          "Psalms 144, 146"
+        ],
+        "readings": [
+          "Isaiah 52.1-12",
+          "Jude"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 10, 57"
+        ],
+        "readings": [
+          "Zephaniah 3.14-end",
+          "Matthew 18.21-end"
+        ]
+      }
+    },
+    "2026-12-20": {
+      "morning": {
+        "psalms": [
+          "Psalm 144"
+        ],
+        "readings": [
+          "Isaiah 7.10-16",
+          "Romans 1.1-7"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 113 [131]"
+        ],
+        "readings": [
+          "Zechariah 2.10-end",
+          "Luke 1.39-55"
+        ]
+      }
+    },
+    "2026-12-21": {
+      "morning": {
+        "psalms": [
+          "Psalms 121, 122, 123"
+        ],
+        "readings": [
+          "Isaiah 52.13—end of 53",
+          "2 Peter 1.1-15"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 80, 84"
+        ],
+        "readings": [
+          "Malachi 1.1, 6-end",
+          "Matthew 19.1-12"
+        ]
+      }
+    },
+    "2026-12-22": {
+      "morning": {
+        "psalms": [
+          "Psalms 124, 125, 126, 127"
+        ],
+        "readings": [
+          "Isaiah 54",
+          "2 Peter 1.16—2.3"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 24, 48"
+        ],
+        "readings": [
+          "Malachi 2.1-16",
+          "Matthew 19.13-15"
+        ]
+      }
+    },
+    "2026-12-23": {
+      "morning": {
+        "psalms": [
+          "Psalms 128, 129, 130, 131"
+        ],
+        "readings": [
+          "Isaiah 55",
+          "2 Peter 2.4-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 89.1-37"
+        ],
+        "readings": [
+          "Malachi 2.17—3.12",
+          "Matthew 19.16-end"
+        ]
+      }
+    },
+    "2026-12-24": {
+      "morning": {
+        "psalms": [
+          "Psalms 45, 113"
+        ],
+        "readings": [
+          "Isaiah 56.1-8",
+          "2 Peter 3"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 85"
+        ],
+        "readings": [
+          "Zechariah 2",
+          "Revelation 1.1-8"
+        ]
+      }
+    },
+    "2026-12-25": {
+      "morning": {
+        "psalms": [
+          "Psalms 110, 117"
+        ],
+        "readings": [
+          "Isaiah 62.1-5",
+          "Matthew 1.18-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 8"
+        ],
+        "readings": [
+          "Isaiah 65.17-25",
+          "Philippians 2.5-11; or Luke 2.1-20 if it has not been"
+        ]
+      }
+    },
+    "2026-12-26": {
+      "morning": {
+        "psalms": [
+          "Psalms 13, 31.1-8, 150"
+        ],
+        "readings": [
+          "Jeremiah 26.12-15",
+          "Acts 6"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 57, 86"
+        ],
+        "readings": [
+          "Genesis 4.1-10",
+          "Matthew 23.34-end"
+        ]
+      }
+    },
+    "2026-12-27": {
+      "morning": {
+        "psalms": [
+          "Psalms 21, 147.13-end"
+        ],
+        "readings": [
+          "Exodus 33.12-end",
+          "1 John 2.1-11"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 97"
+        ],
+        "readings": [
+          "Isaiah 6.1-8",
+          "1 John 5.1-12"
+        ]
+      }
+    },
+    "2026-12-28": {
+      "morning": {
+        "psalms": [
+          "Psalms 36, 146"
+        ],
+        "readings": [
+          "Genesis 37.13-20",
+          "Matthew 18.1-10"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 123, 128"
+        ],
+        "readings": [
+          "Isaiah 49.14-25",
+          "Mark 10.13-16"
+        ]
+      }
+    },
+    "2026-12-29": {
+      "morning": {
+        "psalms": [
+          "Psalms 19, 20"
+        ],
+        "readings": [
+          "Isaiah 57.15-end",
+          "John 1.1-18"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 131, 132"
+        ],
+        "readings": [
+          "Jonah 1",
+          "Colossians 1.1-14"
+        ]
+      }
+    },
+    "2026-12-30": {
+      "morning": {
+        "psalms": [
+          "Psalms 111, 112, 113"
+        ],
+        "readings": [
+          "Isaiah 59.1-15a",
+          "John 1.19-28"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 65, 84"
+        ],
+        "readings": [
+          "Jonah 2",
+          "Colossians 1.15-23"
+        ]
+      }
+    },
+    "2026-12-31": {
+      "morning": {
+        "psalms": [
+          "Psalm 102"
+        ],
+        "readings": [
+          "Isaiah 59.15b-end",
+          "John 1.29-34"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 90, 148"
+        ],
+        "readings": [
+          "Jonah 3-4",
+          "Colossians 1.24—2.7"
+        ]
+      }
+    },
+    "2027-01-01": {
+      "morning": {
+        "psalms": [
+          "Psalms 103, 150"
+        ],
+        "readings": [
+          "Genesis 17.1-13",
+          "Romans 2.17-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 115"
+        ],
+        "readings": [
+          "Deuteronomy 30. [1-10] 11-end",
+          "Acts 3.1-16"
+        ]
+      }
+    },
+    "2027-01-02": {
+      "morning": {
+        "psalms": [
+          "Psalm 18.1-30"
+        ],
+        "readings": [
+          "Isaiah 60.1-12",
+          "John 1.35-42"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 45, 46"
+        ],
+        "readings": [
+          "Ruth 1",
+          "Colossians 2.8-end"
+        ]
+      }
+    },
+    "2027-01-03": {
+      "morning": {
+        "psalms": [
+          "Psalm 87"
+        ],
+        "readings": [
+          "Zechariah 8.1-8",
+          "Luke 2.41-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 135 [or 135.1-14]"
+        ],
+        "readings": [
+          "Isaiah 46.3-end",
+          "Romans 12.1-8"
+        ]
+      }
+    },
+    "2027-01-04": {
+      "morning": {
+        "psalms": [
+          "Psalm 89.1-37"
+        ],
+        "readings": [
+          "Isaiah 61",
+          "John 2.1-12"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 85, 87"
+        ],
+        "readings": [
+          "Ruth 3",
+          "Colossians 3.12—4.1"
+        ]
+      }
+    },
+    "2027-01-05": {
+      "morning": {
+        "psalms": [
+          "Psalms 8, 48"
+        ],
+        "readings": [
+          "Isaiah 62",
+          "John 2.13-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 96, 97"
+        ],
+        "readings": [
+          "Isaiah 49.1-13",
+          "John 4.7-26"
+        ]
+      }
+    },
+    "2027-01-06": {
+      "morning": {
+        "psalms": [
+          "Psalms 132, 113"
+        ],
+        "readings": [
+          "Jeremiah 31.7-14",
+          "John 1.29-34"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 98, 100"
+        ],
+        "readings": [
+          "Isaiah 60.1-9",
+          "John 2.1-11"
+        ]
+      }
+    },
+    "2027-01-07": {
+      "morning": {
+        "psalms": [
+          "Psalms 99, 147.1-12 or 78.1-39*"
+        ],
+        "readings": [
+          "Isaiah 63.7-end",
+          "1 John 3"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 118 or 78.40-end*"
+        ],
+        "readings": [
+          "Jeremiah 23.1-8",
+          "Matthew 20.1-16"
+        ]
+      }
+    },
+    "2027-01-08": {
+      "morning": {
+        "psalms": [
+          "Psalms 46, 147.13-end or 55"
+        ],
+        "readings": [
+          "Isaiah 64",
+          "1 John 4.7-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 145 or 69"
+        ],
+        "readings": [
+          "Jeremiah 30.1-17",
+          "Matthew 20.17-28"
+        ]
+      }
+    },
+    "2027-01-09": {
+      "morning": {
+        "psalms": [
+          "Psalms 2, 148 or 76, 79"
+        ],
+        "readings": [
+          "Isaiah 65.1-16",
+          "1 John 5.1-12"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 36"
+        ],
+        "readings": [
+          "Isaiah 61",
+          "Titus 2.11-14; 3.4-7"
+        ]
+      }
+    },
+    "2027-01-10": {
+      "morning": {
+        "psalms": [
+          "Psalm 89.19-29"
+        ],
+        "readings": [
+          "1 Samuel 16.1-3, 13",
+          "John 1.29-34"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 46 [47]"
+        ],
+        "readings": [
+          "Isaiah 42.1-9",
+          "Ephesians 2.1-10"
+        ]
+      }
+    },
+    "2027-01-11": {
+      "morning": {
+        "psalms": [
+          "Psalms 2, 110 or 80, 82"
+        ],
+        "readings": [
+          "Amos 1",
+          "1 Corinthians 1.1-17"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 34, 36 or 85, 86"
+        ],
+        "readings": [
+          "Genesis 1.1-19",
+          "Matthew 21.1-17"
+        ]
+      }
+    },
+    "2027-01-12": {
+      "morning": {
+        "psalms": [
+          "Psalms 8, 9 or 87, 89.1-18"
+        ],
+        "readings": [
+          "Amos 2",
+          "1 Corinthians 1.18-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 45, 46 or 89.19-end"
+        ],
+        "readings": [
+          "Genesis 1.20—2.3",
+          "Matthew 21.18-32"
+        ]
+      }
+    },
+    "2027-01-13": {
+      "morning": {
+        "psalms": [
+          "Psalms 19, 20 or 119.105-128"
+        ],
+        "readings": [
+          "Amos 3",
+          "1 Corinthians 2"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 47, 48 or 91, 93"
+        ],
+        "readings": [
+          "Genesis 2.4-end",
+          "Matthew 21.33-end"
+        ]
+      }
+    },
+    "2027-01-14": {
+      "morning": {
+        "psalms": [
+          "Psalms 21, 24 or 90, 92"
+        ],
+        "readings": [
+          "Amos 4",
+          "1 Corinthians 3"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 61, 65 or 94"
+        ],
+        "readings": [
+          "Genesis 3",
+          "Matthew 22.1-14"
+        ]
+      }
+    },
+    "2027-01-15": {
+      "morning": {
+        "psalms": [
+          "Psalms 67, 72 or 88 (95)"
+        ],
+        "readings": [
+          "Amos 5.1-17",
+          "1 Corinthians 4"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 68 or 102"
+        ],
+        "readings": [
+          "Genesis 4.1-16, 25-26",
+          "Matthew 22.15-33"
+        ]
+      }
+    },
+    "2027-01-16": {
+      "morning": {
+        "psalms": [
+          "Psalms 29, 33 or 96, 97, 100"
+        ],
+        "readings": [
+          "Amos 5.18-end",
+          "1 Corinthians 5"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 84, 85 or 104"
+        ],
+        "readings": [
+          "Genesis 6.1-10",
+          "Matthew 22.34-end"
+        ]
+      }
+    },
+    "2027-01-17": {
+      "morning": {
+        "psalms": [
+          "Psalm 145.1-12"
+        ],
+        "readings": [
+          "Isaiah 62.1-5",
+          "1Corinthians 6.11-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 96"
+        ],
+        "readings": [
+          "Isaiah 60.9-end",
+          "Hebrews 6.17—7.10"
+        ]
+      }
+    },
+    "2027-01-18": {
+      "morning": {
+        "psalms": [
+          "Psalms 145, 146 or 98, 99, 101"
+        ],
+        "readings": [
+          "Amos 6",
+          "1 Corinthians 6.1-11"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 71 or 105* (or 103)"
+        ],
+        "readings": [
+          "Genesis 6.11—7.10",
+          "Matthew 24.1-14"
+        ]
+      }
+    },
+    "2027-01-19": {
+      "morning": {
+        "psalms": [
+          "Psalms 132, 147.1-12"
+        ],
+        "readings": [
+          "Amos 7",
+          "1 Corinthians 6.12-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 89.1-37 or 107*"
+        ],
+        "readings": [
+          "Genesis 7.11-end",
+          "Matthew 24.15-28"
+        ]
+      }
+    },
+    "2027-01-20": {
+      "morning": {
+        "psalms": [
+          "Psalms 81, 147.13-end"
+        ],
+        "readings": [
+          "Amos 8",
+          "1 Corinthians 7.1-24"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 97, 98 or 119.129-152"
+        ],
+        "readings": [
+          "Genesis 8.1-14",
+          "Matthew 24.29-end"
+        ]
+      }
+    },
+    "2027-01-21": {
+      "morning": {
+        "psalms": [
+          "Psalms 76, 148 or 113, 115"
+        ],
+        "readings": [
+          "Amos 9",
+          "1 Corinthians 7.25-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 99, 100, 111"
+        ],
+        "readings": [
+          "Genesis 8.15—9.7",
+          "Matthew 25.1-13"
+        ]
+      }
+    },
+    "2027-01-22": {
+      "morning": {
+        "psalms": [
+          "Psalms 27, 149 or 139"
+        ],
+        "readings": [
+          "Hosea 1.1—2.1",
+          "1 Corinthians 8"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 73 or 130, 131, 137"
+        ],
+        "readings": [
+          "Genesis 9.8-19",
+          "Matthew 25.14-30"
+        ]
+      }
+    },
+    "2027-01-23": {
+      "morning": {
+        "psalms": [
+          "Psalms 122, 128, 150"
+        ],
+        "readings": [
+          "Hosea 2.2-17",
+          "1 Corinthians 9.1-14"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 61, 66 or 118"
+        ],
+        "readings": [
+          "Genesis 11.1-9",
+          "Matthew 25.31-end"
+        ]
+      }
+    },
+    "2027-01-24": {
+      "morning": {
+        "psalms": [
+          "Psalm 113"
+        ],
+        "readings": [
+          "Jonah 3.1-5, 10",
+          "John 3.16-21"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 33 [or 33.1-12]"
+        ],
+        "readings": [
+          "Jeremiah 3.21—4.2",
+          "Titus 2.1-8, 11-14"
+        ]
+      }
+    },
+    "2027-01-25": {
+      "morning": {
+        "psalms": [
+          "Psalms 66, 147.13-end"
+        ],
+        "readings": [
+          "Ezekiel 3.22-end",
+          "Philippians 3.1-14"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 119.41-56"
+        ],
+        "readings": [
+          "Isaiah 56.1-8",
+          "Colossians 1.24—2.7"
+        ]
+      }
+    },
+    "2027-01-26": {
+      "morning": {
+        "psalms": [
+          "Psalms 34, 36 or 132, 133"
+        ],
+        "readings": [
+          "Hosea 4.1-16",
+          "1 Corinthians 10.1-13"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 145 or (134) 135"
+        ],
+        "readings": [
+          "Genesis 13.2-end",
+          "Matthew 26.17-35"
+        ]
+      }
+    },
+    "2027-01-27": {
+      "morning": {
+        "psalms": [
+          "Psalms 45, 46 or 119.153-end"
+        ],
+        "readings": [
+          "Hosea 5.1-7",
+          "1 Corinthians 10.14—11.1"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 21, 29 or 136"
+        ],
+        "readings": [
+          "Genesis 14",
+          "Matthew 26.36-46"
+        ]
+      }
+    },
+    "2027-01-28": {
+      "morning": {
+        "psalms": [
+          "Psalms 47, 48 or 143, 146"
+        ],
+        "readings": [
+          "Hosea 5.8—6.6",
+          "1 Corinthians 11.2-16"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 24, 33 or 138, 140, 141"
+        ],
+        "readings": [
+          "Genesis 15",
+          "Matthew 26.47-56"
+        ]
+      }
+    },
+    "2027-01-29": {
+      "morning": {
+        "psalms": [
+          "Psalms 61, 65 or 142, 144"
+        ],
+        "readings": [
+          "Hosea 6.7—7.2",
+          "1 Corinthians 11.17-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 67, 77 or 145"
+        ],
+        "readings": [
+          "Genesis 16",
+          "Matthew 26.57-end"
+        ]
+      }
+    },
+    "2027-01-30": {
+      "morning": {
+        "psalms": [
+          "Psalm 68 or 147"
+        ],
+        "readings": [
+          "Hosea 8",
+          "1 Corinthians 12.1-11"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 72, 76 or 148, 149, 150"
+        ],
+        "readings": [
+          "Genesis 17.1-22",
+          "Matthew 27.1-10"
+        ]
+      }
+    },
+    "2027-01-31": {
+      "morning": {
+        "psalms": [
+          "Psalm 71.1-6, 15-17"
+        ],
+        "readings": [
+          "Jeremiah 1.4-10",
+          "Mark 1.40-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 34 [or 34.1-10]"
+        ],
+        "readings": [
+          "1 Samuel 3.1-20",
+          "1 Corinthians 14.12-20"
+        ]
+      }
+    },
+    "2027-02-01": {
+      "morning": {
+        "psalms": [
+          "Psalms 57, 96 or 1, 2, 3"
+        ],
+        "readings": [
+          "Hosea 9",
+          "1 Corinthians 12.12-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 118"
+        ],
+        "readings": [
+          "1 Samuel 1.19b-end",
+          "Hebrews 4.11-end"
+        ]
+      }
+    },
+    "2027-02-02": {
+      "morning": {
+        "psalms": [
+          "Psalms 48, 146"
+        ],
+        "readings": [
+          "Exodus 13.1-16",
+          "Romans 12.1-5"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 122, 132"
+        ],
+        "readings": [
+          "Haggai 2.1-9",
+          "John 2.18-22"
+        ]
+      }
+    },
+    "2027-02-03": {
+      "morning": {
+        "psalms": [
+          "Psalm 119.1-32"
+        ],
+        "readings": [
+          "Hosea 11.1-11",
+          "1 Corinthians 14.1-19"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 11, 12, 13"
+        ],
+        "readings": [
+          "Genesis 19.1-3, 12-29",
+          "Matthew 27.45-56"
+        ]
+      }
+    },
+    "2027-02-04": {
+      "morning": {
+        "psalms": [
+          "Psalms 14, 15, 16"
+        ],
+        "readings": [
+          "Hosea 11.12—end of 12",
+          "1 Corinthians 14.20-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 18*"
+        ],
+        "readings": [
+          "Genesis 21.1-21",
+          "Matthew 27.57-end"
+        ]
+      }
+    },
+    "2027-02-05": {
+      "morning": {
+        "psalms": [
+          "Psalms 17, 19"
+        ],
+        "readings": [
+          "Hosea 13.1-14",
+          "1 Corinthians 16.1-9"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 22"
+        ],
+        "readings": [
+          "Genesis 22.1-19",
+          "Matthew 28.1-15"
+        ]
+      }
+    },
+    "2027-02-06": {
+      "morning": {
+        "psalms": [
+          "Psalms 20, 21, 23"
+        ],
+        "readings": [
+          "Hosea 14",
+          "1 Corinthians 16.10-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 24, 25"
+        ],
+        "readings": [
+          "Genesis 23",
+          "Matthew 28.16-end"
+        ]
+      }
+    },
+    "2027-02-07": {
+      "morning": {
+        "psalms": [
+          "Psalms 27, 150"
+        ],
+        "readings": [
+          "Exodus 24.12-end",
+          "2 Corinthians 3.12-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 2 [99]"
+        ],
+        "readings": [
+          "1 Kings 19.1-16",
+          "2 Peter 1.16-end"
+        ]
+      }
+    },
+    "2027-02-08": {
+      "morning": {
+        "psalms": [
+          "Psalms 27, 30"
+        ],
+        "readings": [
+          "Jeremiah 1",
+          "John 3.1-21"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 26, 28, 29"
+        ],
+        "readings": [
+          "Genesis 37.1-11",
+          "Galatians 1"
+        ]
+      }
+    },
+    "2027-02-09": {
+      "morning": {
+        "psalms": [
+          "Psalms 32, 36"
+        ],
+        "readings": [
+          "Jeremiah 2.1-13",
+          "John 3.22-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 33"
+        ],
+        "readings": [
+          "Genesis 37.12-end",
+          "Galatians 2.1-10"
+        ]
+      }
+    },
+    "2027-02-10": {
+      "morning": {
+        "psalms": [
+          "Psalm 38"
+        ],
+        "readings": [
+          "Daniel 9.3-6, 17-19",
+          "1 Timothy 6.6-19"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 51 or 102"
+        ],
+        "readings": [
+          "Isaiah 1.10-18",
+          "Luke 15.11-end"
+        ]
+      }
+    },
+    "2027-02-11": {
+      "morning": {
+        "psalms": [
+          "Psalm 77 or 37*"
+        ],
+        "readings": [
+          "Jeremiah 2.14-32",
+          "John 4.1-26"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 74 or 39, 40"
+        ],
+        "readings": [
+          "Genesis 39",
+          "Galatians 2.11-end"
+        ]
+      }
+    },
+    "2027-02-12": {
+      "morning": {
+        "psalms": [
+          "Psalms 3, 7 or 31"
+        ],
+        "readings": [
+          "Jeremiah 3.6-22",
+          "John 4.27-42"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 31 or 35"
+        ],
+        "readings": [
+          "Genesis 40",
+          "Galatians 3.1-14"
+        ]
+      }
+    },
+    "2027-02-13": {
+      "morning": {
+        "psalms": [
+          "Psalm 71 or 41, 42, 43"
+        ],
+        "readings": [
+          "Jeremiah 4.1-18",
+          "John 4.43-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 73 or 45, 46"
+        ],
+        "readings": [
+          "Genesis 41.1-24",
+          "Galatians 3.15-22"
+        ]
+      }
+    },
+    "2027-02-14": {
+      "morning": {
+        "psalms": [
+          "Psalm 77"
+        ],
+        "readings": [
+          "Exodus 34.1-10",
+          "Romans 10.8b-13"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 119.17-32"
+        ],
+        "readings": [
+          "Genesis 2.15-17; 3.1-7",
+          "Romans 5.12-19"
+        ]
+      }
+    },
+    "2027-02-15": {
+      "morning": {
+        "psalms": [
+          "Psalms 10, 11 or 44"
+        ],
+        "readings": [
+          "Jeremiah 4.19-end",
+          "John 5.1-18"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 12, 13, 14 or 47, 49"
+        ],
+        "readings": [
+          "Genesis 41.25-45",
+          "Galatians 3.23—4.7"
+        ]
+      }
+    },
+    "2027-02-16": {
+      "morning": {
+        "psalms": [
+          "Psalm 44 or 48, 52"
+        ],
+        "readings": [
+          "Jeremiah 5.1-19",
+          "John 5.19-29"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 46, 49 or 50"
+        ],
+        "readings": [
+          "Genesis 41.46—42.5",
+          "Galatians 4.8-20"
+        ]
+      }
+    },
+    "2027-02-17": {
+      "morning": {
+        "psalms": [
+          "Psalms 6, 17 or 119.57-80"
+        ],
+        "readings": [
+          "Jeremiah 5.20-end",
+          "John 5.30-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 9, 28 or 59, 60, (67)"
+        ],
+        "readings": [
+          "Genesis 42.6-17",
+          "Galatians 4.21—5.1"
+        ]
+      }
+    },
+    "2027-02-18": {
+      "morning": {
+        "psalms": [
+          "Psalms 42, 43 or 56, 57, (63*)"
+        ],
+        "readings": [
+          "Jeremiah 6.9-21",
+          "John 6.1-15"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 137, 138, 142"
+        ],
+        "readings": [
+          "Genesis 42.18-28",
+          "Galatians 5.2-15"
+        ]
+      }
+    },
+    "2027-02-19": {
+      "morning": {
+        "psalms": [
+          "Psalm 22 or 51, 54"
+        ],
+        "readings": [
+          "Jeremiah 6.22-end",
+          "John 6.16-27"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 54, 55 or 38"
+        ],
+        "readings": [
+          "Genesis 42.29-end",
+          "Galatians 5.16-end"
+        ]
+      }
+    },
+    "2027-02-20": {
+      "morning": {
+        "psalms": [
+          "Psalms 59, 63 or 68"
+        ],
+        "readings": [
+          "Jeremiah 7.1-20",
+          "John 6.27-40"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 4, 16 or 65, 66"
+        ],
+        "readings": [
+          "Genesis 43.1-15",
+          "Galatians 6"
+        ]
+      }
+    },
+    "2027-02-21": {
+      "morning": {
+        "psalms": [
+          "Psalm 105.1-6, 37-end"
+        ],
+        "readings": [
+          "Isaiah 51.1-11",
+          "Galatians 3.1-9, 23-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 135 [or 135.1-14]"
+        ],
+        "readings": [
+          "Genesis 12.1-9",
+          "Hebrews 11.1-3, 8-16"
+        ]
+      }
+    },
+    "2027-02-22": {
+      "morning": {
+        "psalms": [
+          "Psalms 26, 32 or 71"
+        ],
+        "readings": [
+          "Jeremiah 7.21-end",
+          "John 6.41-51"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 70, 74 or 72, 75"
+        ],
+        "readings": [
+          "Genesis 43.16-end",
+          "Hebrews 1"
+        ]
+      }
+    },
+    "2027-02-23": {
+      "morning": {
+        "psalms": [
+          "Psalm 50 or 73"
+        ],
+        "readings": [
+          "Jeremiah 8.1-15",
+          "John 6.52-59"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 52, 53, 54 or 74"
+        ],
+        "readings": [
+          "Genesis 44.1-17",
+          "Hebrews 2.1-9"
+        ]
+      }
+    },
+    "2027-02-24": {
+      "morning": {
+        "psalms": [
+          "Psalm 35 or 77"
+        ],
+        "readings": [
+          "Jeremiah 8.18—9.11",
+          "John 6.60-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 3, 51 or 119.81-104"
+        ],
+        "readings": [
+          "Genesis 44.18-end",
+          "Hebrews 2.10-end"
+        ]
+      }
+    },
+    "2027-02-25": {
+      "morning": {
+        "psalms": [
+          "Psalm 34 or 78.1-39*"
+        ],
+        "readings": [
+          "Jeremiah 9.12-24",
+          "John 7.1-13"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 71 or 78.40-end*"
+        ],
+        "readings": [
+          "Genesis 45.1-15",
+          "Hebrews 3.1-6"
+        ]
+      }
+    },
+    "2027-02-26": {
+      "morning": {
+        "psalms": [
+          "Psalms 40, 41 or 55"
+        ],
+        "readings": [
+          "Jeremiah 10.1-16",
+          "John 7.14-24"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 6, 38 or 69"
+        ],
+        "readings": [
+          "Genesis 45.16-end",
+          "Hebrews 3.7-end"
+        ]
+      }
+    },
+    "2027-02-27": {
+      "morning": {
+        "psalms": [
+          "Psalms 3, 25 or 76, 79"
+        ],
+        "readings": [
+          "Jeremiah 10.17-24",
+          "John 7.25-36"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 23, 27 or 81, 84"
+        ],
+        "readings": [
+          "Genesis 46.1-7, 28-end",
+          "Hebrews 4.1-13"
+        ]
+      }
+    },
+    "2027-02-28": {
+      "morning": {
+        "psalms": [
+          "Psalm 18.1-25"
+        ],
+        "readings": [
+          "Jeremiah 38",
+          "Philippians 1.1-26"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 11, 12"
+        ],
+        "readings": [
+          "Exodus 5.1—6.1",
+          "Philippians 3.4b-14"
+        ]
+      }
+    },
+    "2027-03-01": {
+      "morning": {
+        "psalms": [
+          "Psalms 5, 7 or 80, 82"
+        ],
+        "readings": [
+          "Jeremiah 11.1-17",
+          "John 7.37-52"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 11, 17 or 85, 86"
+        ],
+        "readings": [
+          "Genesis 47.1-27",
+          "Hebrews 4.14—5.10"
+        ]
+      }
+    },
+    "2027-03-02": {
+      "morning": {
+        "psalms": [
+          "Psalms 6, 9 or 87, 89.1-18"
+        ],
+        "readings": [
+          "Jeremiah 11.18—12.6",
+          "John 7.53—8.11"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 61, 62, 64 or 89.19-end"
+        ],
+        "readings": [
+          "Genesis 47.28—end of 48",
+          "Hebrews 5.11—6.12"
+        ]
+      }
+    },
+    "2027-03-03": {
+      "morning": {
+        "psalms": [
+          "Psalm 38 or 119.105-128"
+        ],
+        "readings": [
+          "Jeremiah 13.1-11",
+          "John 8.12-30"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 36, 39 or 91, 93"
+        ],
+        "readings": [
+          "Genesis 49.1-32",
+          "Hebrews 6.13-end"
+        ]
+      }
+    },
+    "2027-03-04": {
+      "morning": {
+        "psalms": [
+          "Psalms 56, 57 or 90, 92"
+        ],
+        "readings": [
+          "Jeremiah 14",
+          "John 8.31-47"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 59, 60 or 94"
+        ],
+        "readings": [
+          "Genesis 49.33—end of 50",
+          "Hebrews 7.1-10"
+        ]
+      }
+    },
+    "2027-03-05": {
+      "morning": {
+        "psalms": [
+          "Psalm 22 or 88, (95)"
+        ],
+        "readings": [
+          "Jeremiah 15.10-end",
+          "John 8.48-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 69 or 102"
+        ],
+        "readings": [
+          "Exodus 1.1-14",
+          "Hebrews 7.11-end"
+        ]
+      }
+    },
+    "2027-03-06": {
+      "morning": {
+        "psalms": [
+          "Psalm 31 or 96, 97, 100"
+        ],
+        "readings": [
+          "Jeremiah 16.10—17.4",
+          "John 9.1-17"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 116, 130 or 104"
+        ],
+        "readings": [
+          "Exodus 1.22—2.10",
+          "Hebrews 8"
+        ]
+      }
+    },
+    "2027-03-07": {
+      "morning": {
+        "psalms": [
+          "Psalm 27"
+        ],
+        "readings": [
+          "1 Samuel 16.1-13",
+          "John 9.1-25"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 13, 14"
+        ],
+        "readings": [
+          "Exodus 6.2-13",
+          "Romans 5.1-11; 19.25b-27"
+        ]
+      }
+    },
+    "2027-03-08": {
+      "morning": {
+        "psalms": [
+          "Psalms 70, 77 or 98, 99, 101"
+        ],
+        "readings": [
+          "Jeremiah 17.5-18",
+          "John 9.18-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 25, 28 or 105* (or 103)"
+        ],
+        "readings": [
+          "Exodus 2.11-22",
+          "Hebrews 9.1-14"
+        ]
+      }
+    },
+    "2027-03-09": {
+      "morning": {
+        "psalms": [
+          "Psalms 54, 79 or 106* (or 103)"
+        ],
+        "readings": [
+          "Jeremiah 18.1-12",
+          "John 10.1-10"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 80, 82 or 107*"
+        ],
+        "readings": [
+          "Exodus 2.23—3.20",
+          "Hebrews 9.15-end"
+        ]
+      }
+    },
+    "2027-03-10": {
+      "morning": {
+        "psalms": [
+          "Psalms 63, 90 or 110, 111, 112"
+        ],
+        "readings": [
+          "Jeremiah 18.13-end",
+          "John 10.11-21"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 52, 91 or 119.129-152"
+        ],
+        "readings": [
+          "Exodus 4.1-23",
+          "Hebrews 10.1-18"
+        ]
+      }
+    },
+    "2027-03-11": {
+      "morning": {
+        "psalms": [
+          "Psalms 53, 86 or 113, 115"
+        ],
+        "readings": [
+          "Jeremiah 19.1-13",
+          "John 10.22-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 94 or 114, 116, 117"
+        ],
+        "readings": [
+          "Exodus 4.27—6.1",
+          "Hebrews 10.19-25"
+        ]
+      }
+    },
+    "2027-03-12": {
+      "morning": {
+        "psalms": [
+          "Psalm 102 or 139"
+        ],
+        "readings": [
+          "Jeremiah 19.14—20.6",
+          "John 11.1-16"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 13, 16 or 130, 131, 137"
+        ],
+        "readings": [
+          "Exodus 6.2-13",
+          "Hebrews 10.26-end"
+        ]
+      }
+    },
+    "2027-03-13": {
+      "morning": {
+        "psalms": [
+          "Psalm 32 or 120, 121, 122"
+        ],
+        "readings": [
+          "Jeremiah 20.7-end",
+          "John 11.17-27"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 140, 141, 142 or 118"
+        ],
+        "readings": [
+          "Exodus 7.8-end",
+          "Hebrews 11.1-16"
+        ]
+      }
+    },
+    "2027-03-14": {
+      "morning": {
+        "psalms": [
+          "Psalm 107.1-22"
+        ],
+        "readings": [
+          "Exodus 24.3-8",
+          "Hebrews 12.18-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 34 [or 34.1-10]"
+        ],
+        "readings": [
+          "Exodus 7.8-24",
+          "Romans 5.12-end"
+        ]
+      }
+    },
+    "2027-03-15": {
+      "morning": {
+        "psalms": [
+          "Psalms 73, 121"
+        ],
+        "readings": [
+          "Jeremiah 21.1-10",
+          "John 11.28-44"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 26, 27 or 127, 128, 129"
+        ],
+        "readings": [
+          "Exodus 8.1-19",
+          "Hebrews 11.17-31"
+        ]
+      }
+    },
+    "2027-03-16": {
+      "morning": {
+        "psalms": [
+          "Psalms 35, 123 or 132, 133"
+        ],
+        "readings": [
+          "Jeremiah 22.1-5, 13-19",
+          "John 11.45-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 61, 64 or (134), 135"
+        ],
+        "readings": [
+          "Exodus 8.20-end",
+          "Hebrews 11.32—12.2"
+        ]
+      }
+    },
+    "2027-03-17": {
+      "morning": {
+        "psalms": [
+          "Psalms 55, 124 or 119.153-end"
+        ],
+        "readings": [
+          "Jeremiah 22.20—23.8",
+          "John 12.1-11"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 56, 62 or 136"
+        ],
+        "readings": [
+          "Exodus 9.1-12",
+          "Hebrews 12.3-13"
+        ]
+      }
+    },
+    "2027-03-18": {
+      "morning": {
+        "psalms": [
+          "Psalms 40, 125 or 143, 146"
+        ],
+        "readings": [
+          "Jeremiah 23.9-32",
+          "John 12.12-19"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 42, 43 or 138, 140, 141"
+        ],
+        "readings": [
+          "Exodus 9.13-end",
+          "Hebrews 12.14-end"
+        ]
+      }
+    },
+    "2027-03-19": {
+      "morning": {
+        "psalms": [
+          "Psalms 25, 147.1-12"
+        ],
+        "readings": [
+          "Isaiah 11.1-10",
+          "Matthew 13.54-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 1, 112"
+        ],
+        "readings": [
+          "Genesis 50.22-end",
+          "Matthew 2.13-end"
+        ]
+      }
+    },
+    "2027-03-20": {
+      "morning": {
+        "psalms": [
+          "Psalms 23, 127 or 147"
+        ],
+        "readings": [
+          "Jeremiah 25.1-14",
+          "John 12.36b-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 128, 129, 130"
+        ],
+        "readings": [
+          "Exodus 11",
+          "Hebrews 13.17-end"
+        ]
+      }
+    },
+    "2027-03-21": {
+      "morning": {
+        "psalms": [
+          "Psalms 61, 62"
+        ],
+        "readings": [
+          "Zechariah 9.9-12",
+          "1 Corinthians 2.1-12"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 69.1-20"
+        ],
+        "readings": [
+          "Isaiah 5.1-7",
+          "Mark 12.1-12"
+        ]
+      }
+    },
+    "2027-03-22": {
+      "morning": {
+        "psalms": [
+          "Psalm 41"
+        ],
+        "readings": [
+          "Lamentations 1.1-12a",
+          "Luke 22.1-23"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 25"
+        ],
+        "readings": [
+          "Lamentations 2.8-19",
+          "Colossians 1.18-23"
+        ]
+      }
+    },
+    "2027-03-23": {
+      "morning": {
+        "psalms": [
+          "Psalm 27"
+        ],
+        "readings": [
+          "Lamentations 3.1-18",
+          "Luke 22. [24-38] 39-53"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 55.13-24"
+        ],
+        "readings": [
+          "Lamentations 3.40-51",
+          "Galatians 6.11-end"
+        ]
+      }
+    },
+    "2027-03-24": {
+      "morning": {
+        "psalms": [
+          "Psalm 102 [or 102.1-18]"
+        ],
+        "readings": [
+          "Jeremiah 11.18-20",
+          "Luke 22.54-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 88"
+        ],
+        "readings": [
+          "Isaiah 63.1-9",
+          "Revelation 14.18—15.4"
+        ]
+      }
+    },
+    "2027-03-25": {
+      "morning": {
+        "psalms": [
+          "Psalms 42, 43"
+        ],
+        "readings": [
+          "Leviticus 16.2-24",
+          "Luke 23.1-25"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 39"
+        ],
+        "readings": [
+          "Exodus 11",
+          "Ephesians 2.11-18"
+        ]
+      }
+    },
+    "2027-03-26": {
+      "morning": {
+        "psalms": [
+          "Psalm 69"
+        ],
+        "readings": [
+          "Genesis 22.1-18",
+          "Hebrews 10.1-10"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 130, 143"
+        ],
+        "readings": [
+          "Lamentations 5.15-end",
+          "John 19.38-end; or Colossians 1.18-23"
+        ]
+      }
+    },
+    "2027-03-27": {
+      "morning": {
+        "psalms": [
+          "Psalm 142"
+        ],
+        "readings": [
+          "Hosea 6.1-6",
+          "John 2.18-22"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 116"
+        ],
+        "readings": [
+          "Job 19.21-27",
+          "1 John 5.5-12"
+        ]
+      }
+    },
+    "2027-03-28": {
+      "morning": {
+        "psalms": [
+          "Psalms 114, 117"
+        ],
+        "readings": [
+          "Genesis 1.1-5, 26-end",
+          "2 Corinthians 5.14—6.2"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 105 or 66.1-11"
+        ],
+        "readings": [
+          "Ezekiel 37.1-14",
+          "Luke 24.13-35"
+        ]
+      }
+    },
+    "2027-03-29": {
+      "morning": {
+        "psalms": [
+          "Psalms 111, 117, 146"
+        ],
+        "readings": [
+          "Song of Solomon 1.9—2.7",
+          "Mark 16.1-8"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 135"
+        ],
+        "readings": [
+          "Exodus 12.1-14",
+          "1 Corinthians 15.1-11"
+        ]
+      }
+    },
+    "2027-03-30": {
+      "morning": {
+        "psalms": [
+          "Psalms 112, 147.1-12"
+        ],
+        "readings": [
+          "Song of Solomon 2.8-end",
+          "Luke 24.1-12"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 136"
+        ],
+        "readings": [
+          "Exodus 12.14-36",
+          "1 Corinthians 15.12-19"
+        ]
+      }
+    },
+    "2027-03-31": {
+      "morning": {
+        "psalms": [
+          "Psalms 113, 147.13-end"
+        ],
+        "readings": [
+          "Song of Solomon 3",
+          "Matthew 28.16-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 105"
+        ],
+        "readings": [
+          "Exodus 12.37-end",
+          "1 Corinthians 15.20-28"
+        ]
+      }
+    },
+    "2027-04-01": {
+      "morning": {
+        "psalms": [
+          "Psalms 114, 148"
+        ],
+        "readings": [
+          "Song of Solomon 5.2—6.3",
+          "Luke 7.11-17"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 106"
+        ],
+        "readings": [
+          "Exodus 13.1-16",
+          "1 Corinthians 15.29-34"
+        ]
+      }
+    },
+    "2027-04-02": {
+      "morning": {
+        "psalms": [
+          "Psalms 115, 149"
+        ],
+        "readings": [
+          "Song of Solomon 7.10—8.4",
+          "Luke 8.41-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 107"
+        ],
+        "readings": [
+          "Exodus 13.17—14.14",
+          "1 Corinthians 15.35-50"
+        ]
+      }
+    },
+    "2027-04-03": {
+      "morning": {
+        "psalms": [
+          "Psalms 116, 150"
+        ],
+        "readings": [
+          "Song of Solomon 8.5-7",
+          "John 11.17-44"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 145"
+        ],
+        "readings": [
+          "Exodus 14.15-end",
+          "1 Corinthians 15.51-end"
+        ]
+      }
+    },
+    "2027-04-04": {
+      "morning": {
+        "psalms": [
+          "Psalm 22.20-end"
+        ],
+        "readings": [
+          "Isaiah 53.6-12",
+          "Romans 4.13-25"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 85"
+        ],
+        "readings": [
+          "Genesis 3.8-15",
+          "Galatians 4.1-5"
+        ]
+      }
+    },
+    "2027-04-05": {
+      "morning": {
+        "psalms": [
+          "Psalms 111, 113"
+        ],
+        "readings": [
+          "1 Samuel 2.1-10",
+          "Romans 5.12-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 131, 146"
+        ],
+        "readings": [
+          "Isaiah 52.1-12",
+          "Hebrews 2.5-end"
+        ]
+      }
+    },
+    "2027-04-06": {
+      "morning": {
+        "psalms": [
+          "Psalms 8, 20, 21 or 5, 6, (8)"
+        ],
+        "readings": [
+          "Deuteronomy 1.19-40",
+          "John 20.11-18"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 104 or 9, 10*"
+        ],
+        "readings": [
+          "Exodus 15.22—16.10",
+          "Colossians 1.15-end"
+        ]
+      }
+    },
+    "2027-04-07": {
+      "morning": {
+        "psalms": [
+          "Psalms 16, 30 or 119.1-32"
+        ],
+        "readings": [
+          "Deuteronomy 3.18-end",
+          "John 20.19-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 33 or 11, 12, 13"
+        ],
+        "readings": [
+          "Exodus 16.11-end",
+          "Colossians 2.1-15"
+        ]
+      }
+    },
+    "2027-04-08": {
+      "morning": {
+        "psalms": [
+          "Psalms 28, 29 or 14, 15, 16"
+        ],
+        "readings": [
+          "Deuteronomy 4.1-14",
+          "John 21.1-14"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 34 or 18*"
+        ],
+        "readings": [
+          "Exodus 17",
+          "Colossians 2.16—3.11"
+        ]
+      }
+    },
+    "2027-04-09": {
+      "morning": {
+        "psalms": [
+          "Psalms 57, 61 or 17, 19"
+        ],
+        "readings": [
+          "Deuteronomy 4.15-31",
+          "John 21.15-19"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 118 or 22"
+        ],
+        "readings": [
+          "Exodus 18.1-12",
+          "Colossians 3.12—4.1"
+        ]
+      }
+    },
+    "2027-04-10": {
+      "morning": {
+        "psalms": [
+          "Psalms 63, 84 or 20, 21, 23"
+        ],
+        "readings": [
+          "Deuteronomy 4.32-40",
+          "John 21.20-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 66 or 24, 25"
+        ],
+        "readings": [
+          "Exodus 18.13-end",
+          "Colossians 4.2-end"
+        ]
+      }
+    },
+    "2027-04-11": {
+      "morning": {
+        "psalms": [
+          "Psalm 77.11-end"
+        ],
+        "readings": [
+          "Isaiah 63.7-15",
+          "1 Corinthians 10.1-13"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 142"
+        ],
+        "readings": [
+          "Deuteronomy 7.7-13",
+          "Revelation 2.1-11"
+        ]
+      }
+    },
+    "2027-04-12": {
+      "morning": {
+        "psalms": [
+          "Psalms 96, 97 or 27, 30"
+        ],
+        "readings": [
+          "Deuteronomy 5.1-22",
+          "Ephesians 1.1-14"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 61, 65 or 26, 28, 29"
+        ],
+        "readings": [
+          "Exodus 19",
+          "Luke 1.1-25"
+        ]
+      }
+    },
+    "2027-04-13": {
+      "morning": {
+        "psalms": [
+          "Psalms 98, 99, 100 or 32, 36"
+        ],
+        "readings": [
+          "Deuteronomy 5.22-end",
+          "Ephesians 1.15-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 71 or 33"
+        ],
+        "readings": [
+          "Exodus 20.1-21",
+          "Luke 1.26-38"
+        ]
+      }
+    },
+    "2027-04-14": {
+      "morning": {
+        "psalms": [
+          "Psalm 105 or 34"
+        ],
+        "readings": [
+          "Deuteronomy 6",
+          "Ephesians 2.1-10"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 67, 72 or 119.33-56"
+        ],
+        "readings": [
+          "Exodus 24",
+          "Luke 1.39-56"
+        ]
+      }
+    },
+    "2027-04-15": {
+      "morning": {
+        "psalms": [
+          "Psalm 136 or 37*"
+        ],
+        "readings": [
+          "Deuteronomy 7.1-11",
+          "Ephesians 2.11-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 73 or 39, 40"
+        ],
+        "readings": [
+          "Exodus 25.1-22",
+          "Luke 1.57-end"
+        ]
+      }
+    },
+    "2027-04-16": {
+      "morning": {
+        "psalms": [
+          "Psalm 107 or 31"
+        ],
+        "readings": [
+          "Deuteronomy 7.12-end",
+          "Ephesians 3.1-13"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 77 or 35"
+        ],
+        "readings": [
+          "Exodus 28.1-4a, 29-38",
+          "Luke 2.1-20"
+        ]
+      }
+    },
+    "2027-04-17": {
+      "morning": {
+        "psalms": [
+          "Psalms 108, 110, 111 or 41, 42, 43"
+        ],
+        "readings": [
+          "Deuteronomy 8",
+          "Ephesians 3.14-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 23, 27 or 45, 46"
+        ],
+        "readings": [
+          "Exodus 29.1-9",
+          "Luke 2.21-40"
+        ]
+      }
+    },
+    "2027-04-18": {
+      "morning": {
+        "psalms": [
+          "Psalm 119.89-96"
+        ],
+        "readings": [
+          "Nehemiah 7.73b—8.12",
+          "Luke 24.25-32"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 81.8-end"
+        ],
+        "readings": [
+          "Exodus 16.4-15",
+          "Revelation 2.12-17"
+        ]
+      }
+    },
+    "2027-04-19": {
+      "morning": {
+        "psalms": [
+          "Psalm 103 or 44"
+        ],
+        "readings": [
+          "Deuteronomy 9.1-21",
+          "Ephesians 4.1-16"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 112, 113, 114 or 47, 49"
+        ],
+        "readings": [
+          "Exodus 32.1-14",
+          "Luke 2.41-end"
+        ]
+      }
+    },
+    "2027-04-20": {
+      "morning": {
+        "psalms": [
+          "Psalm 139 or 48, 52"
+        ],
+        "readings": [
+          "Deuteronomy 9.23—10.5",
+          "Ephesians 4.17-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 115, 116 or 50"
+        ],
+        "readings": [
+          "Exodus 32.15-34",
+          "Luke 3.1-14"
+        ]
+      }
+    },
+    "2027-04-21": {
+      "morning": {
+        "psalms": [
+          "Psalm 135 or 119.57-80"
+        ],
+        "readings": [
+          "Deuteronomy 10.12-end",
+          "Ephesians 5.1-14"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 47, 48 or 59, 60, (67)"
+        ],
+        "readings": [
+          "Exodus 33",
+          "Luke 3.15-22"
+        ]
+      }
+    },
+    "2027-04-22": {
+      "morning": {
+        "psalms": [
+          "Psalm 118 or 56, 57, (63*)"
+        ],
+        "readings": [
+          "Deuteronomy 11.8-end",
+          "Ephesians 5.15-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 81, 85 or 61, 62, 64"
+        ],
+        "readings": [
+          "Exodus 34.1-10, 27-end",
+          "Luke 4.1-13"
+        ]
+      }
+    },
+    "2027-04-23": {
+      "morning": {
+        "psalms": [
+          "Psalms 5, 146"
+        ],
+        "readings": [
+          "Joshua 1.1-9",
+          "Ephesians 6.10-20"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 3, 11"
+        ],
+        "readings": [
+          "Isaiah 43.1-7",
+          "John 15.1-8"
+        ]
+      }
+    },
+    "2027-04-24": {
+      "morning": {
+        "psalms": [
+          "Psalm 34 or 68"
+        ],
+        "readings": [
+          "Deuteronomy 15.1-18",
+          "Ephesians 6.10-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 84, 86 or 65, 66"
+        ],
+        "readings": [
+          "Exodus 40.17-end",
+          "Luke 4.31-37"
+        ]
+      }
+    },
+    "2027-04-25": {
+      "morning": {
+        "psalms": [
+          "Psalm 44.16-end"
+        ],
+        "readings": [
+          "Daniel 3.16-28",
+          "Hebrews 11.32—12.2"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 96"
+        ],
+        "readings": [
+          "Isaiah 60.1-14",
+          "Revelation 3.1-13"
+        ]
+      }
+    },
+    "2027-04-26": {
+      "morning": {
+        "psalms": [
+          "Psalms 37.23-end, 148"
+        ],
+        "readings": [
+          "Isaiah 62.6-10",
+          "Acts 12.25—13.13"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 45"
+        ],
+        "readings": [
+          "Ezekiel 1.4-14",
+          "2 Timothy 4.1-11"
+        ]
+      }
+    },
+    "2027-04-27": {
+      "morning": {
+        "psalms": [
+          "Psalms 19, 147.1-12 or 73"
+        ],
+        "readings": [
+          "Deuteronomy 17.8-end",
+          "1 Peter 1.13-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 96, 97 or 74"
+        ],
+        "readings": [
+          "Numbers 11.1-33",
+          "Luke 5.1-11"
+        ]
+      }
+    },
+    "2027-04-28": {
+      "morning": {
+        "psalms": [
+          "Psalms 30, 147.13-end or 77"
+        ],
+        "readings": [
+          "Deuteronomy 18.9-end",
+          "1 Peter 2.1-10"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 98, 99, 100"
+        ],
+        "readings": [
+          "Numbers 12",
+          "Luke 5.12-26"
+        ]
+      }
+    },
+    "2027-04-29": {
+      "morning": {
+        "psalms": [
+          "Psalms 57, 148 or 78.1-39*"
+        ],
+        "readings": [
+          "Deuteronomy 19",
+          "1 Peter 2.11-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 104 or 78.40-end*"
+        ],
+        "readings": [
+          "Numbers 13.1-3, 17-end",
+          "Luke 5.27-end"
+        ]
+      }
+    },
+    "2027-04-30": {
+      "morning": {
+        "psalms": [
+          "Psalms 138, 149 or 55"
+        ],
+        "readings": [
+          "Deuteronomy 21.22—22.8",
+          "1 Peter 3.1-12"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 66 or 69"
+        ],
+        "readings": [
+          "Numbers 14.1-25",
+          "Luke 6.1-11"
+        ]
+      }
+    },
+    "2027-05-01": {
+      "morning": {
+        "psalms": [
+          "Psalms 139, 146"
+        ],
+        "readings": [
+          "Proverbs 4.10-18",
+          "James 1.1-12"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 149"
+        ],
+        "readings": [
+          "Job 23.1-12",
+          "John 1.43-end"
+        ]
+      }
+    },
+    "2027-05-02": {
+      "morning": {
+        "psalms": [
+          "Psalm 104.27-33"
+        ],
+        "readings": [
+          "Ezekiel 47.1-12",
+          "John 21.1-19"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 45"
+        ],
+        "readings": [
+          "Song of Solomon 4.16—5.2; 8.6-7",
+          "Revelation 3.14-end"
+        ]
+      }
+    },
+    "2027-05-03": {
+      "morning": {
+        "psalms": [
+          "Psalms 65, 67 or 80, 82"
+        ],
+        "readings": [
+          "Deuteronomy 26",
+          "1 Peter 4.1-11"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 121, 122, 123 or 85, 86"
+        ],
+        "readings": [
+          "Numbers 16.1-35",
+          "Luke 6.27-38"
+        ]
+      }
+    },
+    "2027-05-04": {
+      "morning": {
+        "psalms": [
+          "Psalms 124, 125, 126, 127"
+        ],
+        "readings": [
+          "Deuteronomy 28.1-14",
+          "1 Peter 4.12-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 128, 129, 130, 131"
+        ],
+        "readings": [
+          "Numbers 16.36-end",
+          "Luke 6.39-end"
+        ]
+      }
+    },
+    "2027-05-05": {
+      "morning": {
+        "psalms": [
+          "Psalms 132, 133 or 119.105-128"
+        ],
+        "readings": [
+          "Deuteronomy 28.58-end",
+          "1 Peter 5"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 15, 24"
+        ],
+        "readings": [
+          "2 Samuel 23.1-5",
+          "Colossians 2.20—3.4"
+        ]
+      }
+    },
+    "2027-05-06": {
+      "morning": {
+        "psalms": [
+          "Psalms 110, 150"
+        ],
+        "readings": [
+          "Isaiah 52.7-end",
+          "Hebrews 7. [11-25] 26-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 8"
+        ],
+        "readings": [
+          "2 Kings 2.1-15",
+          "Revelation 5"
+        ]
+      }
+    },
+    "2027-05-07": {
+      "morning": {
+        "psalms": [
+          "Psalms 20, 81 or 88, (95)"
+        ],
+        "readings": [
+          "Deuteronomy 29.2-15",
+          "1 John 1.1—2.6"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 145 or 102"
+        ],
+        "readings": [
+          "Numbers 20.1-13",
+          "Luke 7.11-17"
+        ]
+      }
+    },
+    "2027-05-08": {
+      "morning": {
+        "psalms": [
+          "Psalms 21, 47 or 96, 97, 100"
+        ],
+        "readings": [
+          "Deuteronomy 30",
+          "1 John 2.7-17"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 84, 85 or 104"
+        ],
+        "readings": [
+          "Numbers 21.4-9",
+          "Luke 7.18-35"
+        ]
+      }
+    },
+    "2027-05-09": {
+      "morning": {
+        "psalms": [
+          "Psalm 76"
+        ],
+        "readings": [
+          "Isaiah 14.3-15",
+          "Revelation 14.1-13"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 147.1-12"
+        ],
+        "readings": [
+          "Isaiah 61",
+          "Luke 4.14-21"
+        ]
+      }
+    },
+    "2027-05-10": {
+      "morning": {
+        "psalms": [
+          "Psalms 93, 96, 97 or 98, 99, 101"
+        ],
+        "readings": [
+          "Deuteronomy 31.1-13",
+          "1 John 2.18-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 18 or 105* (or 103)"
+        ],
+        "readings": [
+          "Numbers 22.1-35",
+          "Luke 7.36-end"
+        ]
+      }
+    },
+    "2027-05-11": {
+      "morning": {
+        "psalms": [
+          "Psalms 98, 99, 100"
+        ],
+        "readings": [
+          "Deuteronomy 31.14-29",
+          "1 John 3.1-10"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 68 or 107*"
+        ],
+        "readings": [
+          "Numbers 22.36—23.12",
+          "Luke 8.1-15"
+        ]
+      }
+    },
+    "2027-05-12": {
+      "morning": {
+        "psalms": [
+          "Psalms 2, 29 or 110, 111, 112"
+        ],
+        "readings": [
+          "Deuteronomy 31.30—32.14",
+          "1 John 3.11-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 36, 46 or 119.129-152"
+        ],
+        "readings": [
+          "Numbers 23.13-end",
+          "Luke 8.16-25"
+        ]
+      }
+    },
+    "2027-05-13": {
+      "morning": {
+        "psalms": [
+          "Psalms 24, 72 or 113, 115"
+        ],
+        "readings": [
+          "Deuteronomy 32.15-47",
+          "1 John 4.1-6"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 139 or 114, 116, 117"
+        ],
+        "readings": [
+          "Numbers 24",
+          "Luke 8.26-39"
+        ]
+      }
+    },
+    "2027-05-14": {
+      "morning": {
+        "psalms": [
+          "Psalms 16, 147.1-12"
+        ],
+        "readings": [
+          "1 Samuel 2.27-35",
+          "Acts 2.37-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 80"
+        ],
+        "readings": [
+          "1 Samuel 16.1-13a",
+          "Matthew 7.15-27"
+        ]
+      }
+    },
+    "2027-05-15": {
+      "morning": {
+        "psalms": [
+          "Psalms 42, 43, or 120, 121, 122"
+        ],
+        "readings": [
+          "Deuteronomy 32.48-end, 34",
+          "1 John 5"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 48"
+        ],
+        "readings": [
+          "Deuteronomy 16.9-15",
+          "John 7.37-39"
+        ]
+      }
+    },
+    "2027-05-16": {
+      "morning": {
+        "psalms": [
+          "Psalm 145"
+        ],
+        "readings": [
+          "Isaiah 11.1-9",
+          "1 Corinthians 12.4-13"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 139.1-11"
+        ],
+        "readings": [
+          "Ezekiel 36.22-28",
+          "Acts 2.22-38"
+        ]
+      }
+    },
+    "2027-05-17": {
+      "morning": {
+        "psalms": [
+          "Psalms 123, 124, 125, 126"
+        ],
+        "readings": [
+          "2 Chronicles 17.1-12",
+          "Romans 1.1-17"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 127, 128, 129"
+        ],
+        "readings": [
+          "Joshua 1",
+          "Luke 9.18-27"
+        ]
+      }
+    },
+    "2027-05-18": {
+      "morning": {
+        "psalms": [
+          "Psalms 132, 133"
+        ],
+        "readings": [
+          "2 Chronicles 18.1-27",
+          "Romans 1.18-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm (134), 135"
+        ],
+        "readings": [
+          "Joshua 2",
+          "Luke 9.28-36"
+        ]
+      }
+    },
+    "2027-05-19": {
+      "morning": {
+        "psalms": [
+          "Psalm 119.153-end"
+        ],
+        "readings": [
+          "2 Chronicles 18.28—end of 19",
+          "Romans 2.1-16"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 136"
+        ],
+        "readings": [
+          "Joshua 3",
+          "Luke 9.37-50"
+        ]
+      }
+    },
+    "2027-05-20": {
+      "morning": {
+        "psalms": [
+          "Psalms 143, 146"
+        ],
+        "readings": [
+          "2 Chronicles 20.1-23",
+          "Romans 2.17-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 138, 140, 141"
+        ],
+        "readings": [
+          "Joshua 4.1—5.1",
+          "Luke 9.51-end"
+        ]
+      }
+    },
+    "2027-05-21": {
+      "morning": {
+        "psalms": [
+          "Psalms 142, 144"
+        ],
+        "readings": [
+          "2 Chronicles 22.10—end of 23",
+          "Romans 3.1-20"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 145"
+        ],
+        "readings": [
+          "Joshua 5.2-end",
+          "Luke 10.1-16"
+        ]
+      }
+    },
+    "2027-05-22": {
+      "morning": {
+        "psalms": [
+          "Psalm 147"
+        ],
+        "readings": [
+          "2 Chronicles 24.1-22",
+          "Romans 3.21-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 97, 98"
+        ],
+        "readings": [
+          "Isaiah 40.12-end",
+          "Mark 1.1-13"
+        ]
+      }
+    },
+    "2027-05-23": {
+      "morning": {
+        "psalms": [
+          "Psalm 33.1-12"
+        ],
+        "readings": [
+          "Proverbs 8.1-4, 22-31",
+          "2 Corinthians 13. [5-10] 11-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 104.1-10"
+        ],
+        "readings": [
+          "Ezekiel 1.4-10, 22-28a",
+          "Revelation 4"
+        ]
+      }
+    },
+    "2027-05-24": {
+      "morning": {
+        "psalms": [
+          "Psalms 1, 2, 3"
+        ],
+        "readings": [
+          "2 Chronicles 26.1-21",
+          "Romans 4.1-12"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 4, 7"
+        ],
+        "readings": [
+          "Joshua 7.1-15",
+          "Luke 10.25-37"
+        ]
+      }
+    },
+    "2027-05-25": {
+      "morning": {
+        "psalms": [
+          "Psalms 5, 6, (8)"
+        ],
+        "readings": [
+          "2 Chronicles 28",
+          "Romans 4.13-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 9, 10*"
+        ],
+        "readings": [
+          "Joshua 7.16-end",
+          "Luke 10.38-end"
+        ]
+      }
+    },
+    "2027-05-26": {
+      "morning": {
+        "psalms": [
+          "Psalm 119.1-32"
+        ],
+        "readings": [
+          "2 Chronicles 29.1-19",
+          "Romans 5.1-11"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 11, 12, 13"
+        ],
+        "readings": [
+          "Joshua 8.1-29",
+          "Luke 11.1-13"
+        ]
+      }
+    },
+    "2027-05-27": {
+      "morning": {
+        "psalms": [
+          "Psalm 147"
+        ],
+        "readings": [
+          "Deuteronomy 8.2-16",
+          "1 Corinthians 10.1-17"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 23, 42, 43"
+        ],
+        "readings": [
+          "Proverbs 9.1-5",
+          "Luke 9.11-17"
+        ]
+      }
+    },
+    "2027-05-28": {
+      "morning": {
+        "psalms": [
+          "Psalms 17, 19"
+        ],
+        "readings": [
+          "2 Chronicles 30",
+          "Romans 6.1-14"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 22"
+        ],
+        "readings": [
+          "Joshua 9.3-26",
+          "Luke 11.29-36"
+        ]
+      }
+    },
+    "2027-05-29": {
+      "morning": {
+        "psalms": [
+          "Psalms 20, 21, 23"
+        ],
+        "readings": [
+          "2 Chronicles 32.1-22",
+          "Romans 6.15-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 24, 25"
+        ],
+        "readings": [
+          "Joshua 10.1-15",
+          "Luke 11.37-end"
+        ]
+      }
+    },
+    "2027-05-30": {
+      "morning": {
+        "psalms": [
+          "Psalms 28, 32"
+        ],
+        "readings": [
+          "Deuteronomy 5.1-21",
+          "Acts 21.17-39a"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 35 [or 35.1-10]"
+        ],
+        "readings": [
+          "Jeremiah 5.1-19",
+          "Romans 7.7-end; 5"
+        ]
+      }
+    },
+    "2027-05-31": {
+      "morning": {
+        "psalms": [
+          "Psalms 85, 150"
+        ],
+        "readings": [
+          "1 Samuel 2.1-10",
+          "Mark 3.31-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 122, 127, 128"
+        ],
+        "readings": [
+          "Zechariah 2.10-end",
+          "John 3.25-30"
+        ]
+      }
+    },
+    "2027-06-01": {
+      "morning": {
+        "psalms": [
+          "Psalms 32, 36"
+        ],
+        "readings": [
+          "2 Chronicles 34.1-18",
+          "Romans 7.7-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 33"
+        ],
+        "readings": [
+          "Joshua 21.43—22.8",
+          "Luke 12.13-21"
+        ]
+      }
+    },
+    "2027-06-02": {
+      "morning": {
+        "psalms": [
+          "Psalm 34"
+        ],
+        "readings": [
+          "2 Chronicles 34.19-end",
+          "Romans 8.1-11"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 119.33-56"
+        ],
+        "readings": [
+          "Joshua 22.9-end",
+          "Luke 12.22-31"
+        ]
+      }
+    },
+    "2027-06-03": {
+      "morning": {
+        "psalms": [
+          "Psalm 37*"
+        ],
+        "readings": [
+          "2 Chronicles 35.1-19",
+          "Romans 8.12-17"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 39, 40"
+        ],
+        "readings": [
+          "Joshua 23",
+          "Luke 12.32-40"
+        ]
+      }
+    },
+    "2027-06-04": {
+      "morning": {
+        "psalms": [
+          "Psalm 31"
+        ],
+        "readings": [
+          "2 Chronicles 35.20—36.10",
+          "Romans 8.18-30"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 35"
+        ],
+        "readings": [
+          "Joshua 24.1-28",
+          "Luke 12.41-48"
+        ]
+      }
+    },
+    "2027-06-05": {
+      "morning": {
+        "psalms": [
+          "Psalms 41, 42, 43"
+        ],
+        "readings": [
+          "2 Chronicles 36.11-end",
+          "Romans 8.31-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 45, 46"
+        ],
+        "readings": [
+          "Joshua 24.29-end",
+          "Luke 12.49-end"
+        ]
+      }
+    },
+    "2027-06-06": {
+      "morning": {
+        "psalms": [
+          "Psalm 36"
+        ],
+        "readings": [
+          "Deuteronomy 6.10-end",
+          "Acts 22.22—23.11"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 37.1-11 [12-17]"
+        ],
+        "readings": [
+          "Jeremiah 6.16-21",
+          "Romans 9.1-13"
+        ]
+      }
+    },
+    "2027-06-07": {
+      "morning": {
+        "psalms": [
+          "Psalm 44"
+        ],
+        "readings": [
+          "Ezra 1",
+          "Romans 9.1-18"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 47, 49"
+        ],
+        "readings": [
+          "Judges 2",
+          "Luke 13.1-9"
+        ]
+      }
+    },
+    "2027-06-08": {
+      "morning": {
+        "psalms": [
+          "Psalms 48, 52"
+        ],
+        "readings": [
+          "Ezra 3",
+          "Romans 9.19-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 50"
+        ],
+        "readings": [
+          "Judges 4.1-23",
+          "Luke 13.10-21"
+        ]
+      }
+    },
+    "2027-06-09": {
+      "morning": {
+        "psalms": [
+          "Psalm 119.57-80"
+        ],
+        "readings": [
+          "Ezra 4.1-5",
+          "Romans 10.1-10"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 59, 60, (67)"
+        ],
+        "readings": [
+          "Judges 5",
+          "Luke 13.22-end"
+        ]
+      }
+    },
+    "2027-06-10": {
+      "morning": {
+        "psalms": [
+          "Psalms 56, 57, (63*)"
+        ],
+        "readings": [
+          "Ezra 4.7-end",
+          "Romans 10.11-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 61, 62, 64"
+        ],
+        "readings": [
+          "Judges 6.1-24",
+          "Luke 14.1-11"
+        ]
+      }
+    },
+    "2027-06-11": {
+      "morning": {
+        "psalms": [
+          "Psalms 100, 101, 117"
+        ],
+        "readings": [
+          "Jeremiah 9.23-24",
+          "Acts 4.32-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 147"
+        ],
+        "readings": [
+          "Ecclesiastes 12.9-end",
+          "Acts 9.26-31"
+        ]
+      }
+    },
+    "2027-06-12": {
+      "morning": {
+        "psalms": [
+          "Psalm 68"
+        ],
+        "readings": [
+          "Ezra 6",
+          "Romans 11.13-24"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 65, 66"
+        ],
+        "readings": [
+          "Judges 7",
+          "Luke 14.25-end"
+        ]
+      }
+    },
+    "2027-06-13": {
+      "morning": {
+        "psalms": [
+          "Psalms 42, 43"
+        ],
+        "readings": [
+          "Deuteronomy 10.12—11.1",
+          "Acts 23.12-35"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 39"
+        ],
+        "readings": [
+          "Jeremiah 7.1-16",
+          "Romans 9.14-26"
+        ]
+      }
+    },
+    "2027-06-14": {
+      "morning": {
+        "psalms": [
+          "Psalm 71"
+        ],
+        "readings": [
+          "Ezra 7",
+          "Romans 11.25-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 72, 75"
+        ],
+        "readings": [
+          "Judges 8.22-end",
+          "Luke 15.1-10"
+        ]
+      }
+    },
+    "2027-06-15": {
+      "morning": {
+        "psalms": [
+          "Psalm 73"
+        ],
+        "readings": [
+          "Ezra 8.15-end",
+          "Romans 12.1-8"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 74"
+        ],
+        "readings": [
+          "Judges 9.1-21",
+          "Luke 15.11-end"
+        ]
+      }
+    },
+    "2027-06-16": {
+      "morning": {
+        "psalms": [
+          "Psalm 77"
+        ],
+        "readings": [
+          "Ezra 9",
+          "Romans 12.9-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 119.81-104"
+        ],
+        "readings": [
+          "Judges 9.22-end",
+          "Luke 16.1-18"
+        ]
+      }
+    },
+    "2027-06-17": {
+      "morning": {
+        "psalms": [
+          "Psalm 78.1-39*"
+        ],
+        "readings": [
+          "Ezra 10.1-17",
+          "Romans 13.1-7"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 78.40-end*"
+        ],
+        "readings": [
+          "Judges 11.1-11",
+          "Luke 16.19-end"
+        ]
+      }
+    },
+    "2027-06-18": {
+      "morning": {
+        "psalms": [
+          "Psalm 55"
+        ],
+        "readings": [
+          "Nehemiah 1",
+          "Romans 13.8-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 69"
+        ],
+        "readings": [
+          "Judges 11.29-end",
+          "Luke 17.1-10"
+        ]
+      }
+    },
+    "2027-06-19": {
+      "morning": {
+        "psalms": [
+          "Psalms 76, 79"
+        ],
+        "readings": [
+          "Nehemiah 2",
+          "Romans 14.1-12"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 81, 84"
+        ],
+        "readings": [
+          "Judges 12.1-7",
+          "Luke 17.11-19"
+        ]
+      }
+    },
+    "2027-06-20": {
+      "morning": {
+        "psalms": [
+          "Psalm 48"
+        ],
+        "readings": [
+          "Deuteronomy 11.1-15",
+          "Acts 27.1-12"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 49"
+        ],
+        "readings": [
+          "Jeremiah 10.1-16",
+          "Romans 11.25-end"
+        ]
+      }
+    },
+    "2027-06-21": {
+      "morning": {
+        "psalms": [
+          "Psalms 80, 82"
+        ],
+        "readings": [
+          "Nehemiah 4",
+          "Romans 14.13-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 85, 86"
+        ],
+        "readings": [
+          "Judges 13.1-24",
+          "Luke 17.20-end"
+        ]
+      }
+    },
+    "2027-06-22": {
+      "morning": {
+        "psalms": [
+          "Psalms 87, 89.1-18"
+        ],
+        "readings": [
+          "Nehemiah 5",
+          "Romans 15.1-13"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 89.19-end"
+        ],
+        "readings": [
+          "Judges 14",
+          "Luke 18.1-14"
+        ]
+      }
+    },
+    "2027-06-23": {
+      "morning": {
+        "psalms": [
+          "Psalm 119.105-128"
+        ],
+        "readings": [
+          "Nehemiah 6.1—7.4",
+          "Romans 15.14-21"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 91, 93"
+        ],
+        "readings": [
+          "Judges 15.1—16.3",
+          "Luke 18.15-30"
+        ]
+      }
+    },
+    "2027-06-24": {
+      "morning": {
+        "psalms": [
+          "Psalms 50, 149"
+        ],
+        "readings": [
+          "Malachi 3.1-6",
+          "Luke 3.1-17"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 80, 82"
+        ],
+        "readings": [
+          "Malachi 4",
+          "Matthew 11.2-19"
+        ]
+      }
+    },
+    "2027-06-25": {
+      "morning": {
+        "psalms": [
+          "Psalms 88, (95)"
+        ],
+        "readings": [
+          "Nehemiah 9.1-23",
+          "Romans 16.1-16"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 102"
+        ],
+        "readings": [
+          "Judges 17",
+          "Luke 19.1-10"
+        ]
+      }
+    },
+    "2027-06-26": {
+      "morning": {
+        "psalms": [
+          "Psalms 96, 97, 100"
+        ],
+        "readings": [
+          "Nehemiah 9.24-end",
+          "Romans 16.17-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 104"
+        ],
+        "readings": [
+          "Judges 18",
+          "Luke 19.11-27"
+        ]
+      }
+    },
+    "2027-06-27": {
+      "morning": {
+        "psalms": [
+          "Psalm 56"
+        ],
+        "readings": [
+          "Deuteronomy 15.1-11",
+          "Acts 27. [13-32] 33-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms [52] 53"
+        ],
+        "readings": [
+          "Jeremiah 11.1-14",
+          "Romans 13.1-10"
+        ]
+      }
+    },
+    "2027-06-28": {
+      "morning": {
+        "psalms": [
+          "Psalms 98, 99, 101"
+        ],
+        "readings": [
+          "Nehemiah 12.27-47",
+          "2 Corinthians 1.1-14"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 105* (or 103)"
+        ],
+        "readings": [
+          "1 Samuel 1.1-20",
+          "Luke 19.28-40"
+        ]
+      }
+    },
+    "2027-06-29": {
+      "morning": {
+        "psalms": [
+          "Psalms 71, 113"
+        ],
+        "readings": [
+          "Isaiah 49.1-6",
+          "Acts 11.1-18"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 124, 138"
+        ],
+        "readings": [
+          "Ezekiel 34.11-16",
+          "John 21.15-22"
+        ]
+      }
+    },
+    "2027-06-30": {
+      "morning": {
+        "psalms": [
+          "Psalms 110, 111, 112"
+        ],
+        "readings": [
+          "Nehemiah 13.15-end",
+          "2 Corinthians 2.5-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 119.129-152"
+        ],
+        "readings": [
+          "1 Samuel 2.12-26",
+          "Luke 20.1-8"
+        ]
+      }
+    },
+    "2027-07-01": {
+      "morning": {
+        "psalms": [
+          "Psalms 113, 115"
+        ],
+        "readings": [
+          "Esther 1",
+          "2 Corinthians 3"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 114, 116, 117"
+        ],
+        "readings": [
+          "1 Samuel 2.27-end",
+          "Luke 20.9-19"
+        ]
+      }
+    },
+    "2027-07-02": {
+      "morning": {
+        "psalms": [
+          "Psalm 139"
+        ],
+        "readings": [
+          "Esther 2",
+          "2 Corinthians 4"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 130, 131, 137"
+        ],
+        "readings": [
+          "1 Samuel 3.1—4.1a",
+          "Luke 20.20-26"
+        ]
+      }
+    },
+    "2027-07-03": {
+      "morning": {
+        "psalms": [
+          "Psalms 92, 146"
+        ],
+        "readings": [
+          "2 Samuel 15.17-21",
+          "John 11.1-16"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 139"
+        ],
+        "readings": [
+          "Job 42.1-6",
+          "1 Peter 1.3-12"
+        ]
+      }
+    },
+    "2027-07-04": {
+      "morning": {
+        "psalms": [
+          "Psalm 57"
+        ],
+        "readings": [
+          "Deuteronomy 24.10-end",
+          "Acts 28.1-16"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms [63] 64"
+        ],
+        "readings": [
+          "Jeremiah 20.1-11a",
+          "Romans 14.1-17"
+        ]
+      }
+    },
+    "2027-07-05": {
+      "morning": {
+        "psalms": [
+          "Psalms 123, 124, 125, 126"
+        ],
+        "readings": [
+          "Esther 4",
+          "2 Corinthians 6.1—7.1"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 127, 128, 129"
+        ],
+        "readings": [
+          "1 Samuel 5",
+          "Luke 20.41—21.4"
+        ]
+      }
+    },
+    "2027-07-06": {
+      "morning": {
+        "psalms": [
+          "Psalms 132, 133"
+        ],
+        "readings": [
+          "Esther 5",
+          "2 Corinthians 7.2-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms (134), 135"
+        ],
+        "readings": [
+          "1 Samuel 6.1-16",
+          "Luke 21.5-19"
+        ]
+      }
+    },
+    "2027-07-07": {
+      "morning": {
+        "psalms": [
+          "Psalm 119.153-end"
+        ],
+        "readings": [
+          "Esther 6.1-13",
+          "2 Corinthians 8.1-15"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 136"
+        ],
+        "readings": [
+          "1 Samuel 7",
+          "Luke 21.20-28"
+        ]
+      }
+    },
+    "2027-07-08": {
+      "morning": {
+        "psalms": [
+          "Psalms 143, 146"
+        ],
+        "readings": [
+          "Esther 6.14—end of 7",
+          "2 Corinthians 8.16—9.5"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 138, 140, 141"
+        ],
+        "readings": [
+          "1 Samuel 8",
+          "Luke 21.29-end"
+        ]
+      }
+    },
+    "2027-07-09": {
+      "morning": {
+        "psalms": [
+          "Psalms 142, 144"
+        ],
+        "readings": [
+          "Esther 8",
+          "2 Corinthians 9.6-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 145"
+        ],
+        "readings": [
+          "1 Samuel 9.1-14",
+          "Luke 22.1-13"
+        ]
+      }
+    },
+    "2027-07-10": {
+      "morning": {
+        "psalms": [
+          "Psalm 147"
+        ],
+        "readings": [
+          "Esther 9.20-28",
+          "2 Corinthians 10"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 148, 149, 150"
+        ],
+        "readings": [
+          "1 Samuel 9.15—10.1",
+          "Luke 22.14-23"
+        ]
+      }
+    },
+    "2027-07-11": {
+      "morning": {
+        "psalms": [
+          "Psalm 65"
+        ],
+        "readings": [
+          "Deuteronomy 28.1-14",
+          "Acts 28.17-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 66 [or 66.1-8]"
+        ],
+        "readings": [
+          "Job 4.1; 5.6-end",
+          "Romans 15.14-29"
+        ]
+      }
+    },
+    "2027-07-12": {
+      "morning": {
+        "psalms": [
+          "Psalms 1, 2, 3"
+        ],
+        "readings": [
+          "Jeremiah 26",
+          "2 Corinthians 11.1-15"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 4, 7"
+        ],
+        "readings": [
+          "1 Samuel 10.1-16",
+          "Luke 22.24-30"
+        ]
+      }
+    },
+    "2027-07-13": {
+      "morning": {
+        "psalms": [
+          "Psalms 5, 6, (8)"
+        ],
+        "readings": [
+          "Jeremiah 28",
+          "2 Corinthians 11.16-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 9, 10"
+        ],
+        "readings": [
+          "1 Samuel 10.17-end",
+          "Luke 22.31-38"
+        ]
+      }
+    },
+    "2027-07-14": {
+      "morning": {
+        "psalms": [
+          "Psalm 119.1-32"
+        ],
+        "readings": [
+          "Jeremiah 29.1-14",
+          "2 Corinthians 12"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 11, 12, 13"
+        ],
+        "readings": [
+          "1 Samuel 11",
+          "Luke 22.39-46"
+        ]
+      }
+    },
+    "2027-07-15": {
+      "morning": {
+        "psalms": [
+          "Psalms 14, 15, 16"
+        ],
+        "readings": [
+          "Jeremiah 30.1-11",
+          "2 Corinthians 13"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 18*"
+        ],
+        "readings": [
+          "1 Samuel 12",
+          "Luke 22.47-62"
+        ]
+      }
+    },
+    "2027-07-16": {
+      "morning": {
+        "psalms": [
+          "Psalms 17, 19"
+        ],
+        "readings": [
+          "Jeremiah 30.12-22",
+          "James 1.1-11"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 22"
+        ],
+        "readings": [
+          "1 Samuel 13.5-18",
+          "Luke 22.63-end"
+        ]
+      }
+    },
+    "2027-07-17": {
+      "morning": {
+        "psalms": [
+          "Psalms 20, 21, 23"
+        ],
+        "readings": [
+          "Jeremiah 31.1-22",
+          "James 1.12-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 24, 25"
+        ],
+        "readings": [
+          "1 Samuel 13.19—14.15",
+          "Luke 23.1-12"
+        ]
+      }
+    },
+    "2027-07-18": {
+      "morning": {
+        "psalms": [
+          "Psalms 67, 70"
+        ],
+        "readings": [
+          "Deuteronomy 30.1-10",
+          "1 Peter 3.8-18"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 73 [or 73.21-end]"
+        ],
+        "readings": [
+          "Job 13.13—14.6",
+          "Hebrews 2.5-end"
+        ]
+      }
+    },
+    "2027-07-19": {
+      "morning": {
+        "psalms": [
+          "Psalms 27, 30"
+        ],
+        "readings": [
+          "Jeremiah 31.23-25, 27-37",
+          "James 2.1-13"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 26, 28, 29"
+        ],
+        "readings": [
+          "1 Samuel 14.24-46",
+          "Luke 23.13-25"
+        ]
+      }
+    },
+    "2027-07-20": {
+      "morning": {
+        "psalms": [
+          "Psalms 32, 36"
+        ],
+        "readings": [
+          "Jeremiah 32.1-15",
+          "James 2.14-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 33"
+        ],
+        "readings": [
+          "1 Samuel 15.1-23",
+          "Luke 23.26-43"
+        ]
+      }
+    },
+    "2027-07-21": {
+      "morning": {
+        "psalms": [
+          "Psalm 34"
+        ],
+        "readings": [
+          "Jeremiah 33.1-13",
+          "James 3"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 119.33-56"
+        ],
+        "readings": [
+          "1 Samuel 16",
+          "Luke 23.44-56a"
+        ]
+      }
+    },
+    "2027-07-22": {
+      "morning": {
+        "psalms": [
+          "Psalms 30, 32, 150"
+        ],
+        "readings": [
+          "1 Samuel 16.14-end",
+          "Luke 8.1-3"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 63"
+        ],
+        "readings": [
+          "Zephaniah 3.14-end",
+          "Mark 15.40—16.7"
+        ]
+      }
+    },
+    "2027-07-23": {
+      "morning": {
+        "psalms": [
+          "Psalm 31"
+        ],
+        "readings": [
+          "Jeremiah 35",
+          "James 4.13—5.6"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 35"
+        ],
+        "readings": [
+          "1 Samuel 17.31-54",
+          "Luke 24.13-35"
+        ]
+      }
+    },
+    "2027-07-24": {
+      "morning": {
+        "psalms": [
+          "Psalms 41, 42, 43"
+        ],
+        "readings": [
+          "Jeremiah 36.1-18",
+          "James 5.7-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 45, 46"
+        ],
+        "readings": [
+          "1 Samuel 17.55—18.16",
+          "Luke 24.36-end; 144"
+        ]
+      }
+    },
+    "2027-07-25": {
+      "morning": {
+        "psalms": [
+          "Psalms 7, 29, 117"
+        ],
+        "readings": [
+          "2 Kings 1.9-15",
+          "Luke 9.46-56"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 94"
+        ],
+        "readings": [
+          "Jeremiah 26.1-15",
+          "Mark 1.14-20"
+        ]
+      }
+    },
+    "2027-07-26": {
+      "morning": {
+        "psalms": [
+          "Psalm 44"
+        ],
+        "readings": [
+          "Jeremiah 36.19-end",
+          "Mark 1.1-13"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 47, 49"
+        ],
+        "readings": [
+          "1 Samuel 19.1-18",
+          "Acts 1.1-14"
+        ]
+      }
+    },
+    "2027-07-27": {
+      "morning": {
+        "psalms": [
+          "Psalms 48, 52"
+        ],
+        "readings": [
+          "Jeremiah 37",
+          "Mark 1.14-20"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 50"
+        ],
+        "readings": [
+          "1 Samuel 20.1-17",
+          "Acts 1.15-end"
+        ]
+      }
+    },
+    "2027-07-28": {
+      "morning": {
+        "psalms": [
+          "Psalm 119.57-80"
+        ],
+        "readings": [
+          "Jeremiah 38.1-13",
+          "Mark 1.21-28"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 59, 60 (67)"
+        ],
+        "readings": [
+          "1 Samuel 20.18-end",
+          "Acts 2.1-21"
+        ]
+      }
+    },
+    "2027-07-29": {
+      "morning": {
+        "psalms": [
+          "Psalms 56, 57 (63*)"
+        ],
+        "readings": [
+          "Jeremiah 38.14-end",
+          "Mark 1.29-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 61, 62, 64"
+        ],
+        "readings": [
+          "1 Samuel 21.1—22.5",
+          "Acts 2.22-36"
+        ]
+      }
+    },
+    "2027-07-30": {
+      "morning": {
+        "psalms": [
+          "Psalms 51, 54"
+        ],
+        "readings": [
+          "Jeremiah 39",
+          "Mark 2.1-12"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 38"
+        ],
+        "readings": [
+          "1 Samuel 22.6-end",
+          "Acts 2.37-end"
+        ]
+      }
+    },
+    "2027-07-31": {
+      "morning": {
+        "psalms": [
+          "Psalm 68"
+        ],
+        "readings": [
+          "Jeremiah 40",
+          "Mark 2.13-22"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 65, 66"
+        ],
+        "readings": [
+          "1 Samuel 23",
+          "Acts 3.1-10"
+        ]
+      }
+    },
+    "2027-08-01": {
+      "morning": {
+        "psalms": [
+          "Psalm 86"
+        ],
+        "readings": [
+          "Song of Solomon 5.2-end",
+          "2 Peter 1.1-15"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 88 [or 88.1-10]"
+        ],
+        "readings": [
+          "Job 28",
+          "Hebrews 11.17-31"
+        ]
+      }
+    },
+    "2027-08-02": {
+      "morning": {
+        "psalms": [
+          "Psalm 71"
+        ],
+        "readings": [
+          "Jeremiah 41",
+          "Mark 2.23—3.6"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 72, 75"
+        ],
+        "readings": [
+          "1 Samuel 24",
+          "Acts 3.11-end"
+        ]
+      }
+    },
+    "2027-08-03": {
+      "morning": {
+        "psalms": [
+          "Psalm 73"
+        ],
+        "readings": [
+          "Jeremiah 42",
+          "Mark 3.7-19a"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 74"
+        ],
+        "readings": [
+          "1 Samuel 26",
+          "Acts 4.1-12"
+        ]
+      }
+    },
+    "2027-08-04": {
+      "morning": {
+        "psalms": [
+          "Psalm 77"
+        ],
+        "readings": [
+          "Jeremiah 43",
+          "Mark 3.19b-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 119.81-104"
+        ],
+        "readings": [
+          "1 Samuel 28.3-end",
+          "Acts 4.13-31"
+        ]
+      }
+    },
+    "2027-08-05": {
+      "morning": {
+        "psalms": [
+          "Psalm 78.1-39*"
+        ],
+        "readings": [
+          "Jeremiah 44.1-14",
+          "Mark 4.1-20"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 78.40-end*"
+        ],
+        "readings": [
+          "1 Samuel 31",
+          "Acts 4.32—5.11"
+        ]
+      }
+    },
+    "2027-08-06": {
+      "morning": {
+        "psalms": [
+          "Psalms 27, 150"
+        ],
+        "readings": [
+          "1 Kings 19.1-16",
+          "1 John 3.1-3"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 72"
+        ],
+        "readings": [
+          "Exodus 34.29-end",
+          "2 Corinthians 3"
+        ]
+      }
+    },
+    "2027-08-07": {
+      "morning": {
+        "psalms": [
+          "Psalms 76, 79"
+        ],
+        "readings": [
+          "Jeremiah 45",
+          "Mark 4.35-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 81, 84"
+        ],
+        "readings": [
+          "2 Samuel 2.1-11",
+          "Acts 5.27-end"
+        ]
+      }
+    },
+    "2027-08-08": {
+      "morning": {
+        "psalms": [
+          "Psalm 90"
+        ],
+        "readings": [
+          "Song of Solomon 8.5-7",
+          "2 Peter 3.8-13"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 91 [or 91.1-12]"
+        ],
+        "readings": [
+          "Job 39.1—40.4",
+          "Hebrews 12.1-17"
+        ]
+      }
+    },
+    "2027-08-09": {
+      "morning": {
+        "psalms": [
+          "Psalms 80, 82"
+        ],
+        "readings": [
+          "Micah 1.1-9",
+          "Mark 5.1-20"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 85, 86"
+        ],
+        "readings": [
+          "2 Samuel 3.12-end",
+          "Acts 6"
+        ]
+      }
+    },
+    "2027-08-10": {
+      "morning": {
+        "psalms": [
+          "Psalms 87, 89.1-18"
+        ],
+        "readings": [
+          "Micah 2",
+          "Mark 5.21-34"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 89.19-end"
+        ],
+        "readings": [
+          "2 Samuel 5.1-12",
+          "Acts 7.1-16"
+        ]
+      }
+    },
+    "2027-08-11": {
+      "morning": {
+        "psalms": [
+          "Psalm 119.105-128"
+        ],
+        "readings": [
+          "Micah 3",
+          "Mark 5.35-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 91, 93"
+        ],
+        "readings": [
+          "2 Samuel 6.1-19",
+          "Acts 7.17-43"
+        ]
+      }
+    },
+    "2027-08-12": {
+      "morning": {
+        "psalms": [
+          "Psalms 90, 92"
+        ],
+        "readings": [
+          "Micah 4.1—5.1",
+          "Mark 6.1-13"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 94"
+        ],
+        "readings": [
+          "2 Samuel 7.1-17",
+          "Acts 7.44-53"
+        ]
+      }
+    },
+    "2027-08-13": {
+      "morning": {
+        "psalms": [
+          "Psalms 88, (95)"
+        ],
+        "readings": [
+          "Micah 5.2-end",
+          "Mark 6.14-29"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 102"
+        ],
+        "readings": [
+          "2 Samuel 7.18-end",
+          "Acts 7.54—8.3"
+        ]
+      }
+    },
+    "2027-08-14": {
+      "morning": {
+        "psalms": [
+          "Psalms 96, 97, 100"
+        ],
+        "readings": [
+          "Micah 6",
+          "Mark 6.30-44; 1s"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 104"
+        ],
+        "readings": [
+          "2 Samuel 9",
+          "Acts 8.4-25"
+        ]
+      }
+    },
+    "2027-08-15": {
+      "morning": {
+        "psalms": [
+          "Psalms 98, 138, 147.1-12"
+        ],
+        "readings": [
+          "Isaiah 7.10-15",
+          "Luke 11.27-28"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 132"
+        ],
+        "readings": [
+          "Song of Solomon 2.1-7",
+          "Acts 1.6-14"
+        ]
+      }
+    },
+    "2027-08-16": {
+      "morning": {
+        "psalms": [
+          "Psalms 98, 99, 101"
+        ],
+        "readings": [
+          "Micah 7.1-7",
+          "Mark 6.45-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 105* (or 103)"
+        ],
+        "readings": [
+          "2 Samuel 11",
+          "Acts 8.26-end"
+        ]
+      }
+    },
+    "2027-08-17": {
+      "morning": {
+        "psalms": [
+          "Psalm 106* (or 103)"
+        ],
+        "readings": [
+          "Micah 7.8-end",
+          "Mark 7.1-13"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 107*"
+        ],
+        "readings": [
+          "2 Samuel 12.1-25",
+          "Acts 9.1-19a"
+        ]
+      }
+    },
+    "2027-08-18": {
+      "morning": {
+        "psalms": [
+          "Psalms 110, 111, 112"
+        ],
+        "readings": [
+          "Habakkuk 1.1-11",
+          "Mark 7.14-23"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 119.129-152"
+        ],
+        "readings": [
+          "2 Samuel 15.1-12",
+          "Acts 9.19b-31"
+        ]
+      }
+    },
+    "2027-08-19": {
+      "morning": {
+        "psalms": [
+          "Psalms 113, 115"
+        ],
+        "readings": [
+          "Habakkuk 1.12—2.5",
+          "Mark 7.24-30"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 114, 116, 117"
+        ],
+        "readings": [
+          "2 Samuel 15.13-end",
+          "Acts 9.32-end"
+        ]
+      }
+    },
+    "2027-08-20": {
+      "morning": {
+        "psalms": [
+          "Psalm 139"
+        ],
+        "readings": [
+          "Habakkuk 2.6-end",
+          "Mark 7.31-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 130, 131, 137"
+        ],
+        "readings": [
+          "2 Samuel 16.1-14",
+          "Acts 10.1-16"
+        ]
+      }
+    },
+    "2027-08-21": {
+      "morning": {
+        "psalms": [
+          "Psalms 120, 121, 122"
+        ],
+        "readings": [
+          "Habakkuk 3.2-19a",
+          "Mark 8.1-10"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 118"
+        ],
+        "readings": [
+          "2 Samuel 17.1-23",
+          "Acts 10.17-33"
+        ]
+      }
+    },
+    "2027-08-22": {
+      "morning": {
+        "psalms": [
+          "Psalm 115"
+        ],
+        "readings": [
+          "Jonah 2",
+          "Revelation 1"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 116 [or 116.10-end]"
+        ],
+        "readings": [
+          "Exodus 4.27—5.1",
+          "Hebrews 13.16-21"
+        ]
+      }
+    },
+    "2027-08-23": {
+      "morning": {
+        "psalms": [
+          "Psalms 123, 124, 125, 126"
+        ],
+        "readings": [
+          "Haggai 1.1-11",
+          "Mark 8.11-21"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 127, 128, 129"
+        ],
+        "readings": [
+          "2 Samuel 18.1-18",
+          "Acts 10.34-end"
+        ]
+      }
+    },
+    "2027-08-24": {
+      "morning": {
+        "psalms": [
+          "Psalms 86, 117"
+        ],
+        "readings": [
+          "Genesis 28.10-17",
+          "John 1.43-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 91, 116"
+        ],
+        "readings": [
+          "Deuteronomy 18.15-19",
+          "Matthew 10.1-22"
+        ]
+      }
+    },
+    "2027-08-25": {
+      "morning": {
+        "psalms": [
+          "Psalm 119.153-end"
+        ],
+        "readings": [
+          "Haggai 2.10-end",
+          "Mark 8.27—9.1"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 136"
+        ],
+        "readings": [
+          "2 Samuel 19.8b-23",
+          "Acts 11.19-end"
+        ]
+      }
+    },
+    "2027-08-26": {
+      "morning": {
+        "psalms": [
+          "Psalms 143, 146"
+        ],
+        "readings": [
+          "Zechariah 1.1-17",
+          "Mark 9.2-13"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 138, 140, 141"
+        ],
+        "readings": [
+          "2 Samuel 19.24-end",
+          "Acts 12.1-17"
+        ]
+      }
+    },
+    "2027-08-27": {
+      "morning": {
+        "psalms": [
+          "Psalms 142, 144"
+        ],
+        "readings": [
+          "Zechariah 1.18—end of 2",
+          "Mark 9.14-29"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 145"
+        ],
+        "readings": [
+          "2 Samuel 23.1-7",
+          "Acts 12.18-end"
+        ]
+      }
+    },
+    "2027-08-28": {
+      "morning": {
+        "psalms": [
+          "Psalm 147"
+        ],
+        "readings": [
+          "Zechariah 3",
+          "Mark 9.30-37"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 148, 149, 150"
+        ],
+        "readings": [
+          "2 Samuel 24",
+          "Acts 13.1-12"
+        ]
+      }
+    },
+    "2027-08-29": {
+      "morning": {
+        "psalms": [
+          "Psalm 119.17-40"
+        ],
+        "readings": [
+          "Jonah 3.1-9",
+          "Revelation 3.14-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 119.1-16 [or 119.9-16]"
+        ],
+        "readings": [
+          "Exodus 12.21-27",
+          "Matthew 4.23—5.20"
+        ]
+      }
+    },
+    "2027-08-30": {
+      "morning": {
+        "psalms": [
+          "Psalms 1, 2, 3"
+        ],
+        "readings": [
+          "Zechariah 4",
+          "Mark 9.38-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 4, 7"
+        ],
+        "readings": [
+          "1 Kings 1.5-31",
+          "Acts 13.13-43"
+        ]
+      }
+    },
+    "2027-08-31": {
+      "morning": {
+        "psalms": [
+          "Psalms 5, 6 (8)"
+        ],
+        "readings": [
+          "Zechariah 6.9-end",
+          "Mark 10.1-16"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 9, 10*"
+        ],
+        "readings": [
+          "1 Kings 1.32—2.4; 2.10-12",
+          "Acts 13.44—14.7"
+        ]
+      }
+    },
+    "2027-09-01": {
+      "morning": {
+        "psalms": [
+          "Psalm 119.1-32"
+        ],
+        "readings": [
+          "Zechariah 7",
+          "Mark 10.17-31"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 11, 12, 13"
+        ],
+        "readings": [
+          "1 Kings 3",
+          "Acts 14.8-end"
+        ]
+      }
+    },
+    "2027-09-02": {
+      "morning": {
+        "psalms": [
+          "Psalms 14, 15, 16"
+        ],
+        "readings": [
+          "Zechariah 8.1-8",
+          "Mark 10.32-34"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 18*"
+        ],
+        "readings": [
+          "1 Kings 4.29—5.12",
+          "Acts 15.1-21"
+        ]
+      }
+    },
+    "2027-09-03": {
+      "morning": {
+        "psalms": [
+          "Psalms 17, 19"
+        ],
+        "readings": [
+          "Zechariah 8.9-end",
+          "Mark 10.35-45"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 22"
+        ],
+        "readings": [
+          "1 Kings 6.1, 11-28",
+          "Acts 15.22-35"
+        ]
+      }
+    },
+    "2027-09-04": {
+      "morning": {
+        "psalms": [
+          "Psalms 20, 21, 23"
+        ],
+        "readings": [
+          "Zechariah 9.1-12",
+          "Mark 10.46-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 24, 25"
+        ],
+        "readings": [
+          "1 Kings 8.1-30",
+          "Acts 15.36—16.5"
+        ]
+      }
+    },
+    "2027-09-05": {
+      "morning": {
+        "psalms": [
+          "Psalm 119.57-72"
+        ],
+        "readings": [
+          "Jonah 3.10—4.11",
+          "Revelation 8.1-5"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 119.41-56"
+        ],
+        "readings": [
+          "Exodus 14.5-end",
+          "Matthew 6.1-18"
+        ]
+      }
+    },
+    "2027-09-06": {
+      "morning": {
+        "psalms": [
+          "Psalms 27, 30"
+        ],
+        "readings": [
+          "Zechariah 10",
+          "Mark 11.1-11"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 26, 28, 29"
+        ],
+        "readings": [
+          "1 Kings 8.31-62",
+          "Acts 16.6-24"
+        ]
+      }
+    },
+    "2027-09-07": {
+      "morning": {
+        "psalms": [
+          "Psalms 32, 36"
+        ],
+        "readings": [
+          "Zechariah 11.4-end",
+          "Mark 11.12-26"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 33"
+        ],
+        "readings": [
+          "1 Kings 8.63—9.9",
+          "Acts 16.25-end"
+        ]
+      }
+    },
+    "2027-09-08": {
+      "morning": {
+        "psalms": [
+          "Psalm 34"
+        ],
+        "readings": [
+          "Zechariah 12.1-10",
+          "Mark 11.27-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 119.33-56"
+        ],
+        "readings": [
+          "1 Kings 10.1-25",
+          "Acts 17.1-15"
+        ]
+      }
+    },
+    "2027-09-09": {
+      "morning": {
+        "psalms": [
+          "Psalm 37*"
+        ],
+        "readings": [
+          "Zechariah 13",
+          "Mark 12.1-12"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 39, 40"
+        ],
+        "readings": [
+          "1 Kings 11.1-13",
+          "Acts 17.16-end"
+        ]
+      }
+    },
+    "2027-09-10": {
+      "morning": {
+        "psalms": [
+          "Psalm 31"
+        ],
+        "readings": [
+          "Zechariah 14.1-11",
+          "Mark 12.13-17"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 35"
+        ],
+        "readings": [
+          "1 Kings 11.26-end",
+          "Acts 18.1-21"
+        ]
+      }
+    },
+    "2027-09-11": {
+      "morning": {
+        "psalms": [
+          "Psalms 41, 42, 43"
+        ],
+        "readings": [
+          "Zechariah 14.12-end",
+          "Mark 12.18-27"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 45, 46"
+        ],
+        "readings": [
+          "1 Kings 12.1-24",
+          "Acts 18.22—19.7"
+        ]
+      }
+    },
+    "2027-09-12": {
+      "morning": {
+        "psalms": [
+          "Psalm 119.105-120"
+        ],
+        "readings": [
+          "Isaiah 44.24—45.8",
+          "Revelation 12.1-12"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 119.73-88"
+        ],
+        "readings": [
+          "Exodus 18.13-26",
+          "Matthew 7.1-14"
+        ]
+      }
+    },
+    "2027-09-13": {
+      "morning": {
+        "psalms": [
+          "Psalm 44"
+        ],
+        "readings": [
+          "Ezekiel 1.1-14",
+          "Mark 12.28-34"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 47, 49"
+        ],
+        "readings": [
+          "1 Kings 12.25—13.10",
+          "Acts 19.8-20; 6"
+        ]
+      }
+    },
+    "2027-09-14": {
+      "morning": {
+        "psalms": [
+          "Psalms 2, 8, 146"
+        ],
+        "readings": [
+          "Genesis 3.1-15",
+          "John 12.27-36a"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 110, 150"
+        ],
+        "readings": [
+          "Isaiah 63.1-16",
+          "1 Corinthians 1.18-25"
+        ]
+      }
+    },
+    "2027-09-15": {
+      "morning": {
+        "psalms": [
+          "Psalm 119.57-80"
+        ],
+        "readings": [
+          "Ezekiel 2.3—3.11",
+          "Mark 13.1-13"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 59, 60, (67)"
+        ],
+        "readings": [
+          "1 Kings 17",
+          "Acts 20.1-16"
+        ]
+      }
+    },
+    "2027-09-16": {
+      "morning": {
+        "psalms": [
+          "Psalms 56, 57, (63*)"
+        ],
+        "readings": [
+          "Ezekiel 3.12-end",
+          "Mark 13.14-23"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 61, 62, 64"
+        ],
+        "readings": [
+          "1 Kings 18.1-20",
+          "Acts 20.17-end"
+        ]
+      }
+    },
+    "2027-09-17": {
+      "morning": {
+        "psalms": [
+          "Psalms 51, 54"
+        ],
+        "readings": [
+          "Ezekiel 8",
+          "Mark 13.24-31"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 38"
+        ],
+        "readings": [
+          "1 Kings 18.21-end",
+          "Acts 21.1-16"
+        ]
+      }
+    },
+    "2027-09-18": {
+      "morning": {
+        "psalms": [
+          "Psalm 68"
+        ],
+        "readings": [
+          "Ezekiel 9",
+          "Mark 13.32-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 65, 66"
+        ],
+        "readings": [
+          "1 Kings 19",
+          "Acts 21.17-36"
+        ]
+      }
+    },
+    "2027-09-19": {
+      "morning": {
+        "psalms": [
+          "Psalm 119.153-end"
+        ],
+        "readings": [
+          "Isaiah 45.9-22",
+          "Revelation 14.1-5"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 119.137-152"
+        ],
+        "readings": [
+          "Exodus 19.10-end",
+          "Matthew 8.23-end"
+        ]
+      }
+    },
+    "2027-09-20": {
+      "morning": {
+        "psalms": [
+          "Psalm 71"
+        ],
+        "readings": [
+          "Ezekiel 10.1-19",
+          "Mark 14.1-11"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 72, 75"
+        ],
+        "readings": [
+          "1 Kings 21",
+          "Acts 21.37—22.21"
+        ]
+      }
+    },
+    "2027-09-21": {
+      "morning": {
+        "psalms": [
+          "Psalms 49, 117"
+        ],
+        "readings": [
+          "1 Kings 19.15-end",
+          "2 Timothy 3.14-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 119.33-40, 89-96"
+        ],
+        "readings": [
+          "Ecclesiastes 5.4-12",
+          "Matthew 19.16-end"
+        ]
+      }
+    },
+    "2027-09-22": {
+      "morning": {
+        "psalms": [
+          "Psalm 77"
+        ],
+        "readings": [
+          "Ezekiel 12.1-16",
+          "Mark 14.26-42"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 119.81-104"
+        ],
+        "readings": [
+          "1 Kings 22.29-45",
+          "Acts 23.12-end"
+        ]
+      }
+    },
+    "2027-09-23": {
+      "morning": {
+        "psalms": [
+          "Psalm 78.1-39*"
+        ],
+        "readings": [
+          "Ezekiel 12.17-end",
+          "Mark 14.43-52"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 78.40-end*"
+        ],
+        "readings": [
+          "2 Kings 1.2-17",
+          "Acts 24.1-23"
+        ]
+      }
+    },
+    "2027-09-24": {
+      "morning": {
+        "psalms": [
+          "Psalm 55"
+        ],
+        "readings": [
+          "Ezekiel 13.1-16",
+          "Mark 14.53-65"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 69"
+        ],
+        "readings": [
+          "2 Kings 2.1-18",
+          "Acts 24.24—25.12"
+        ]
+      }
+    },
+    "2027-09-25": {
+      "morning": {
+        "psalms": [
+          "Psalms 76, 79"
+        ],
+        "readings": [
+          "Ezekiel 14.1-11",
+          "Mark 14.66-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 81, 84"
+        ],
+        "readings": [
+          "2 Kings 4.1-37",
+          "Acts 25.13-end"
+        ]
+      }
+    },
+    "2027-09-26": {
+      "morning": {
+        "psalms": [
+          "Psalm 122"
+        ],
+        "readings": [
+          "Isaiah 48.12-end",
+          "Luke 11.37-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 120, 121"
+        ],
+        "readings": [
+          "Exodus 24",
+          "Matthew 9.1-8"
+        ]
+      }
+    },
+    "2027-09-27": {
+      "morning": {
+        "psalms": [
+          "Psalms 80, 82"
+        ],
+        "readings": [
+          "Ezekiel 14.12-end",
+          "Mark 15.1-15"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 85, 86"
+        ],
+        "readings": [
+          "2 Kings 5",
+          "Acts 26.1-23"
+        ]
+      }
+    },
+    "2027-09-28": {
+      "morning": {
+        "psalms": [
+          "Psalms 87, 89.1-18"
+        ],
+        "readings": [
+          "Ezekiel 18.1-20",
+          "Mark 15.16-32"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 89.19-end"
+        ],
+        "readings": [
+          "2 Kings 6.1-23",
+          "Acts 26.24-end"
+        ]
+      }
+    },
+    "2027-09-29": {
+      "morning": {
+        "psalms": [
+          "Psalms 34, 150"
+        ],
+        "readings": [
+          "Daniel 12.1-4",
+          "Acts 12.1-11"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 138, 148"
+        ],
+        "readings": [
+          "Daniel 10.4-end",
+          "Revelation 5"
+        ]
+      }
+    },
+    "2027-09-30": {
+      "morning": {
+        "psalms": [
+          "Psalms 90, 92"
+        ],
+        "readings": [
+          "Ezekiel 20.1-20",
+          "Mark 15.42-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 94"
+        ],
+        "readings": [
+          "2 Kings 9.17-end",
+          "Acts 27.27-end"
+        ]
+      }
+    },
+    "2027-10-01": {
+      "morning": {
+        "psalms": [
+          "Psalms 88, (95)"
+        ],
+        "readings": [
+          "Ezekiel 20.21-38",
+          "Mark 16.1-8"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 102"
+        ],
+        "readings": [
+          "2 Kings 12.1-19",
+          "Acts 28.1-16"
+        ]
+      }
+    },
+    "2027-10-02": {
+      "morning": {
+        "psalms": [
+          "Psalms 96, 97, 100"
+        ],
+        "readings": [
+          "Ezekiel 24.15-end",
+          "Mark 16.9-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 104"
+        ],
+        "readings": [
+          "2 Kings 17.1-23",
+          "Acts 28.17-end"
+        ]
+      }
+    },
+    "2027-10-03": {
+      "morning": {
+        "psalms": [
+          "Psalms 123, 124"
+        ],
+        "readings": [
+          "Isaiah 49.13-23",
+          "Luke 12.1-12"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 125, 126"
+        ],
+        "readings": [
+          "Joshua 3.7-end",
+          "Matthew 10.1-22"
+        ]
+      }
+    },
+    "2027-10-04": {
+      "morning": {
+        "psalms": [
+          "Psalms 98, 99, 101"
+        ],
+        "readings": [
+          "Ezekiel 28.1-19",
+          "John 13.1-11"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 105* (or 103)"
+        ],
+        "readings": [
+          "2 Kings 17.24-end",
+          "Philippians 1.1-11"
+        ]
+      }
+    },
+    "2027-10-05": {
+      "morning": {
+        "psalms": [
+          "Psalm 106* (or 103)"
+        ],
+        "readings": [
+          "Ezekiel 33.1-20",
+          "John 13.12-20"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 107*"
+        ],
+        "readings": [
+          "2 Kings 18.1-12",
+          "Philippians 1.12-end"
+        ]
+      }
+    },
+    "2027-10-06": {
+      "morning": {
+        "psalms": [
+          "Psalms 110, 111, 112"
+        ],
+        "readings": [
+          "Ezekiel 33.21-end",
+          "John 13.21-30"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 119.129-152"
+        ],
+        "readings": [
+          "2 Kings 18.13-end",
+          "Philippians 2.1-13"
+        ]
+      }
+    },
+    "2027-10-07": {
+      "morning": {
+        "psalms": [
+          "Psalms 113, 115"
+        ],
+        "readings": [
+          "Ezekiel 34.1-16",
+          "John 13.31-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 114, 116, 117"
+        ],
+        "readings": [
+          "2 Kings 19.1-19",
+          "Philippians 2.14-end"
+        ]
+      }
+    },
+    "2027-10-08": {
+      "morning": {
+        "psalms": [
+          "Psalm 139"
+        ],
+        "readings": [
+          "Ezekiel 34.17-end",
+          "John 14.1-14"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 130, 131, 137"
+        ],
+        "readings": [
+          "2 Kings 19.20-36",
+          "Philippians 3.1—4.1"
+        ]
+      }
+    },
+    "2027-10-09": {
+      "morning": {
+        "psalms": [
+          "Psalms 120, 121, 122"
+        ],
+        "readings": [
+          "Ezekiel 36.16-36",
+          "John 14.15-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 118"
+        ],
+        "readings": [
+          "2 Kings 20",
+          "Philippians 4.2-end"
+        ]
+      }
+    },
+    "2027-10-10": {
+      "morning": {
+        "psalms": [
+          "Psalms 129, 130"
+        ],
+        "readings": [
+          "Isaiah 50.4-10",
+          "Luke 13.22-30"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 127 [128]"
+        ],
+        "readings": [
+          "Joshua 5.13—6.20",
+          "Matthew 11.20-end"
+        ]
+      }
+    },
+    "2027-10-11": {
+      "morning": {
+        "psalms": [
+          "Psalms 123, 124, 125, 126"
+        ],
+        "readings": [
+          "Ezekiel 37.1-14",
+          "John 15.1-11"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 127, 128, 129"
+        ],
+        "readings": [
+          "2 Kings 21.1-18",
+          "1 Timothy 1.1-17"
+        ]
+      }
+    },
+    "2027-10-12": {
+      "morning": {
+        "psalms": [
+          "Psalms 132, 133"
+        ],
+        "readings": [
+          "Ezekiel 37.15-end",
+          "John 15.12-17"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms (134), 135"
+        ],
+        "readings": [
+          "2 Kings 22.1—23.3",
+          "1 Timothy 1.18—end of 2"
+        ]
+      }
+    },
+    "2027-10-13": {
+      "morning": {
+        "psalms": [
+          "Psalm 119.153-end"
+        ],
+        "readings": [
+          "Ezekiel 39.21-end",
+          "John 15.18-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 136"
+        ],
+        "readings": [
+          "2 Kings 23.4-25",
+          "1 Timothy 3"
+        ]
+      }
+    },
+    "2027-10-14": {
+      "morning": {
+        "psalms": [
+          "Psalms 143, 146"
+        ],
+        "readings": [
+          "Ezekiel 43.1-12",
+          "John 16.1-15"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 138, 140, 141"
+        ],
+        "readings": [
+          "2 Kings 23.36—24.17",
+          "1 Timothy 4"
+        ]
+      }
+    },
+    "2027-10-15": {
+      "morning": {
+        "psalms": [
+          "Psalms 142, 144"
+        ],
+        "readings": [
+          "Ezekiel 44.4-16",
+          "John 16.16-22"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 145"
+        ],
+        "readings": [
+          "2 Kings 24.18—25.12",
+          "1 Timothy 5.1-16"
+        ]
+      }
+    },
+    "2027-10-16": {
+      "morning": {
+        "psalms": [
+          "Psalm 147"
+        ],
+        "readings": [
+          "Ezekiel 47.1-12",
+          "John 16.23-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 148, 149, 150"
+        ],
+        "readings": [
+          "2 Kings 25.22-end",
+          "1 Timothy 5.17-end"
+        ]
+      }
+    },
+    "2027-10-17": {
+      "morning": {
+        "psalms": [
+          "Psalms 133, 134, 137.1-6"
+        ],
+        "readings": [
+          "Isaiah 54.1-14",
+          "Luke 13.31-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 141"
+        ],
+        "readings": [
+          "Joshua 14.6-14",
+          "Matthew 12.1-21"
+        ]
+      }
+    },
+    "2027-10-18": {
+      "morning": {
+        "psalms": [
+          "Psalms 145, 146"
+        ],
+        "readings": [
+          "Isaiah 55",
+          "Luke 1.1-4"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 103"
+        ],
+        "readings": [
+          "Isaiah 61.1-6",
+          "Colossians 4.7-end"
+        ]
+      }
+    },
+    "2027-10-19": {
+      "morning": {
+        "psalms": [
+          "Psalms 5, 6 (8)"
+        ],
+        "readings": [
+          "Ecclesiastes 2",
+          "John 17.6-19"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 9, 10*"
+        ],
+        "readings": [
+          "Exodus 29.38—30.16",
+          "1 Timothy 6.11-end"
+        ]
+      }
+    },
+    "2027-10-20": {
+      "morning": {
+        "psalms": [
+          "Psalm 119.1-32"
+        ],
+        "readings": [
+          "Ecclesiastes 3.1-15",
+          "John 17.20-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 11, 12, 13"
+        ],
+        "readings": [
+          "Leviticus 8",
+          "2 Timothy 1.1-14"
+        ]
+      }
+    },
+    "2027-10-21": {
+      "morning": {
+        "psalms": [
+          "Psalms 14, 15, 16"
+        ],
+        "readings": [
+          "Ecclesiastes 3.16—end of 4",
+          "John 18.1-11"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 18*"
+        ],
+        "readings": [
+          "Leviticus 9",
+          "2 Timothy 1.15—2.13"
+        ]
+      }
+    },
+    "2027-10-22": {
+      "morning": {
+        "psalms": [
+          "Psalms 17, 19"
+        ],
+        "readings": [
+          "Ecclesiastes 5",
+          "John 18.12-27"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 22"
+        ],
+        "readings": [
+          "Leviticus 16.2-24",
+          "2 Timothy 2.14-end"
+        ]
+      }
+    },
+    "2027-10-23": {
+      "morning": {
+        "psalms": [
+          "Psalms 20, 21, 23"
+        ],
+        "readings": [
+          "Ecclesiastes 6",
+          "John 18.28-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 24, 25"
+        ],
+        "readings": [
+          "Leviticus 17",
+          "2 Timothy 3"
+        ]
+      }
+    },
+    "2027-10-24": {
+      "morning": {
+        "psalms": [
+          "Psalm 119.89-104"
+        ],
+        "readings": [
+          "Isaiah 59.9-20",
+          "Luke 14.1-14; or Luke 14.1-14"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 119.121-136"
+        ],
+        "readings": [
+          "Ecclesiastes 11, 12",
+          "2 Timothy 2.1-7"
+        ]
+      }
+    },
+    "2027-10-25": {
+      "morning": {
+        "psalms": [
+          "Psalms 27, 30"
+        ],
+        "readings": [
+          "Ecclesiastes 7.1-14",
+          "John 19.1-16"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 26, 28, 29"
+        ],
+        "readings": [
+          "Leviticus 19.1-18, 30-end",
+          "2 Timothy 4.1-8"
+        ]
+      }
+    },
+    "2027-10-26": {
+      "morning": {
+        "psalms": [
+          "Psalms 32, 36"
+        ],
+        "readings": [
+          "Ecclesiastes 7.15-end",
+          "John 19.17-30"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 33"
+        ],
+        "readings": [
+          "Leviticus 23.1-22",
+          "2 Timothy 4.9-end"
+        ]
+      }
+    },
+    "2027-10-27": {
+      "morning": {
+        "psalms": [
+          "Psalm 34"
+        ],
+        "readings": [
+          "Ecclesiastes 8",
+          "John 19.31-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 119.33-56"
+        ],
+        "readings": [
+          "Leviticus 23.23-end",
+          "Titus 1; 125, 126"
+        ]
+      }
+    },
+    "2027-10-28": {
+      "morning": {
+        "psalms": [
+          "Psalms 116, 117"
+        ],
+        "readings": [
+          "Isaiah 45.18-end",
+          "Luke 6.12-16"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 119.1-16"
+        ],
+        "readings": [
+          "Jeremiah 3.11-18",
+          "Jude 1-4, 17-end"
+        ]
+      }
+    },
+    "2027-10-29": {
+      "morning": {
+        "psalms": [
+          "Psalm 31"
+        ],
+        "readings": [
+          "Ecclesiastes 11.1-8",
+          "John 20.11-18"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 35"
+        ],
+        "readings": [
+          "Leviticus 25.1-24",
+          "Titus 3"
+        ]
+      }
+    },
+    "2027-10-30": {
+      "morning": {
+        "psalms": [
+          "Psalms 41, 42, 43"
+        ],
+        "readings": [
+          "Ecclesiastes 11.9—end of 12",
+          "John 20.19-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 45, 46"
+        ],
+        "readings": [
+          "Numbers 6.1-5, 21-end",
+          "Philemon"
+        ]
+      }
+    },
+    "2027-10-31": {
+      "morning": {
+        "psalms": [
+          "Psalms 112, 149"
+        ],
+        "readings": [
+          "Jeremiah 31.31-34",
+          "1 John 3.1-3"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 1, 5"
+        ],
+        "readings": [
+          "Isaiah 40.27-end",
+          "Revelation 19.6-10"
+        ]
+      }
+    },
+    "2027-11-01": {
+      "morning": {
+        "psalms": [
+          "Psalms 15, 84, 149"
+        ],
+        "readings": [
+          "Isaiah 35",
+          "Luke 9.18-27"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 148, 150"
+        ],
+        "readings": [
+          "Isaiah 65.17-end",
+          "Hebrews 11.32—12.2"
+        ]
+      }
+    },
+    "2027-11-02": {
+      "morning": {
+        "psalms": [
+          "Psalms 5, 147.1-12 or 48, 52"
+        ],
+        "readings": [
+          "Isaiah 1.21-end",
+          "Matthew 2.1-15"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 98, 99, 100 or 50"
+        ],
+        "readings": [
+          "Daniel 2.1-24",
+          "Revelation 2.1-11"
+        ]
+      }
+    },
+    "2027-11-03": {
+      "morning": {
+        "psalms": [
+          "Psalms 9, 147.13-end"
+        ],
+        "readings": [
+          "Isaiah 2.1-11",
+          "Matthew 2.16-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 111, 112, 116"
+        ],
+        "readings": [
+          "Daniel 2.25-end",
+          "Revelation 2.12-end"
+        ]
+      }
+    },
+    "2027-11-04": {
+      "morning": {
+        "psalms": [
+          "Psalms 11, 15, 148 or 56, 57, (63*)"
+        ],
+        "readings": [
+          "Isaiah 2.12-end",
+          "Matthew 3"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 118 or 61, 62, 64"
+        ],
+        "readings": [
+          "Daniel 3.1-18",
+          "Revelation 3.1-13"
+        ]
+      }
+    },
+    "2027-11-05": {
+      "morning": {
+        "psalms": [
+          "Psalms 16, 149 or 51, 54"
+        ],
+        "readings": [
+          "Isaiah 3.1-15",
+          "Matthew 4.1-11"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 137, 138, 143 or 38"
+        ],
+        "readings": [
+          "Daniel 3.19-end",
+          "Revelation 3.14-end"
+        ]
+      }
+    },
+    "2027-11-06": {
+      "morning": {
+        "psalms": [
+          "Psalms 18.31-end, 150 or 68"
+        ],
+        "readings": [
+          "Isaiah 4.2—5.7",
+          "Matthew 4.12-22"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 145 or 65, 66"
+        ],
+        "readings": [
+          "Daniel 4.1-18",
+          "Revelation 4"
+        ]
+      }
+    },
+    "2027-11-07": {
+      "morning": {
+        "psalms": [
+          "Psalm 136"
+        ],
+        "readings": [
+          "Micah 4.1-5",
+          "Philippians 4.6-9"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 46 [82]"
+        ],
+        "readings": [
+          "Isaiah 10.33—11.9",
+          "John 14.1-29 (or 23-29)"
+        ]
+      }
+    },
+    "2027-11-08": {
+      "morning": {
+        "psalms": [
+          "Psalms 19, 20 or 71"
+        ],
+        "readings": [
+          "Isaiah 5.8-24",
+          "Matthew 4.23—5.12"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 34 or 72, 75"
+        ],
+        "readings": [
+          "Daniel 4.19-end",
+          "Revelation 5"
+        ]
+      }
+    },
+    "2027-11-09": {
+      "morning": {
+        "psalms": [
+          "Psalms 21, 24 or 73"
+        ],
+        "readings": [
+          "Isaiah 5.25-end",
+          "Matthew 5.13-20"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 36, 40 or 74"
+        ],
+        "readings": [
+          "Daniel 5.1-12",
+          "Revelation 6"
+        ]
+      }
+    },
+    "2027-11-10": {
+      "morning": {
+        "psalms": [
+          "Psalms 23, 25 or 77"
+        ],
+        "readings": [
+          "Isaiah 6",
+          "Matthew 5.21-37"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 37 or 119.81-104"
+        ],
+        "readings": [
+          "Daniel 5.13-end",
+          "Revelation 7.1-4, 9-end"
+        ]
+      }
+    },
+    "2027-11-11": {
+      "morning": {
+        "psalms": [
+          "Psalms 26, 27 or 78.1-39*"
+        ],
+        "readings": [
+          "Isaiah 7.1-17",
+          "Matthew 5.38-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 42, 43 or 78.40-end*"
+        ],
+        "readings": [
+          "Daniel 6",
+          "Revelation 8"
+        ]
+      }
+    },
+    "2027-11-12": {
+      "morning": {
+        "psalms": [
+          "Psalms 28, 32 or 55"
+        ],
+        "readings": [
+          "Isaiah 8.1-15",
+          "Matthew 6.1-18"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 31 or 69"
+        ],
+        "readings": [
+          "Daniel 7.1-14",
+          "Revelation 9.1-12"
+        ]
+      }
+    },
+    "2027-11-13": {
+      "morning": {
+        "psalms": [
+          "Psalm 33 or 76, 79"
+        ],
+        "readings": [
+          "Isaiah 8.16—9.7",
+          "Matthew 6.19-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 84, 86 or 81, 84"
+        ],
+        "readings": [
+          "Daniel 7.15-end",
+          "Revelation 9.13-end"
+        ]
+      }
+    },
+    "2027-11-14": {
+      "morning": {
+        "psalms": [
+          "Psalm 96"
+        ],
+        "readings": [
+          "1 Samuel 9.27—10.2a; 10.17-26",
+          "Matthew 13.31-35"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 95"
+        ],
+        "readings": [
+          "Daniel 3 [or 3.13-end]",
+          "Matthew 13.24-30, 36-43"
+        ]
+      }
+    },
+    "2027-11-15": {
+      "morning": {
+        "psalms": [
+          "Psalms 46, 47 or 80, 82"
+        ],
+        "readings": [
+          "Isaiah 9.8—10.4",
+          "Matthew 7.1-12"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 70, 71 or 85, 86"
+        ],
+        "readings": [
+          "Daniel 8.1-14",
+          "Revelation 10"
+        ]
+      }
+    },
+    "2027-11-16": {
+      "morning": {
+        "psalms": [
+          "Psalms 48, 52 or 87, 89.1-18"
+        ],
+        "readings": [
+          "Isaiah 10.5-19",
+          "Matthew 7.13-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 67, 72 or 89.19-end"
+        ],
+        "readings": [
+          "Daniel 8.15-end",
+          "Revelation 11.1-14"
+        ]
+      }
+    },
+    "2027-11-17": {
+      "morning": {
+        "psalms": [
+          "Psalms 56, 57 or 119.105-128"
+        ],
+        "readings": [
+          "Isaiah 10.20-32",
+          "Matthew 8.1-13"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 73 or 91, 93"
+        ],
+        "readings": [
+          "Daniel 9.1-19",
+          "Revelation 11.15-end"
+        ]
+      }
+    },
+    "2027-11-18": {
+      "morning": {
+        "psalms": [
+          "Psalms 61, 62 or 90, 92"
+        ],
+        "readings": [
+          "Isaiah 10.33—11.9",
+          "Matthew 8.14-22"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 74, 76 or 94"
+        ],
+        "readings": [
+          "Daniel 9.20-end",
+          "Revelation 12"
+        ]
+      }
+    },
+    "2027-11-19": {
+      "morning": {
+        "psalms": [
+          "Psalms 63, 65 or 88, (95)"
+        ],
+        "readings": [
+          "Isaiah 11.10—end of 12",
+          "Matthew 8.23-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 77 or 102"
+        ],
+        "readings": [
+          "Daniel 10.1—11.1",
+          "Revelation 13.1-10"
+        ]
+      }
+    },
+    "2027-11-20": {
+      "morning": {
+        "psalms": [
+          "Psalm 78.1-39 or 96, 97, 100"
+        ],
+        "readings": [
+          "Isaiah 13.1-13",
+          "Matthew 9.1-17"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 78.40-end or 104"
+        ],
+        "readings": [
+          "Daniel 12",
+          "Revelation 13.11-end"
+        ]
+      }
+    },
+    "2027-11-21": {
+      "morning": {
+        "psalms": [
+          "Psalms 29, 110"
+        ],
+        "readings": [
+          "Isaiah 32.1-8",
+          "Revelation 3.7-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalm 72 [or 72.1-7]"
+        ],
+        "readings": [
+          "Daniel 5",
+          "John 6.1-15"
+        ]
+      }
+    },
+    "2027-11-22": {
+      "morning": {
+        "psalms": [
+          "Psalms 92, 96 or 98, 99, 101"
+        ],
+        "readings": [
+          "Isaiah 14.3-20",
+          "Matthew 9.18-34"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 80, 81 or 105* (or 103)"
+        ],
+        "readings": [
+          "Isaiah 40.1-11",
+          "Revelation 14.1-13"
+        ]
+      }
+    },
+    "2027-11-23": {
+      "morning": {
+        "psalms": [
+          "Psalms 97, 98, 100"
+        ],
+        "readings": [
+          "Isaiah 17",
+          "Matthew 9.35—10.15"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 99, 101 or 107*"
+        ],
+        "readings": [
+          "Isaiah 40.12-26",
+          "Revelation 14.14—end of 15"
+        ]
+      }
+    },
+    "2027-11-24": {
+      "morning": {
+        "psalms": [
+          "Psalms 110, 111, 112"
+        ],
+        "readings": [
+          "Isaiah 19",
+          "Matthew 10.16-33"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 121, 122, 123, 124"
+        ],
+        "readings": [
+          "Isaiah 40.27—41.7",
+          "Revelation 16.1-11"
+        ]
+      }
+    },
+    "2027-11-25": {
+      "morning": {
+        "psalms": [
+          "Psalms 125, 126, 127, 128"
+        ],
+        "readings": [
+          "Isaiah 21.1-12",
+          "Matthew 10.34—11.1"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 131, 132, 133"
+        ],
+        "readings": [
+          "Isaiah 41.8-20",
+          "Revelation 16.12-end"
+        ]
+      }
+    },
+    "2027-11-26": {
+      "morning": {
+        "psalms": [
+          "Psalm 139"
+        ],
+        "readings": [
+          "Isaiah 22.1-14",
+          "Matthew 11.2-19"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 146, 147 or 130, 131, 137"
+        ],
+        "readings": [
+          "Isaiah 41.21—42.9",
+          "Revelation 17"
+        ]
+      }
+    },
+    "2027-11-27": {
+      "morning": {
+        "psalms": [
+          "Psalm 145 or 120, 121, 122"
+        ],
+        "readings": [
+          "Isaiah 24",
+          "Matthew 11.20-end"
+        ]
+      },
+      "evening": {
+        "psalms": [
+          "Psalms 148, 149, 150 or 118"
+        ],
+        "readings": [
+          "Isaiah 42.10-17",
+          "Revelation 18"
+        ]
+      }
+    }
+  }
+}
